@@ -11,17 +11,17 @@
     it: Campobasso a piedi — tour del centro storico con GPS
     es: Campobasso a pie — ruta por el casco antiguo con GPS
   summary:
-    en: A 14-stop, 2.1 km walking tour for international students, from the 19th-century centre up to Monforte
-      Castle. The map shows the route and your live GPS position (it never leaves the phone); near each stop its card
-      opens with a photo and a short history. Texts in Italian, English, Spanish, French and German, plus printable
+    en: A 14-stop, 1.8 km walking tour for international students, from the 19th-century centre up to Monforte
+      Castle. A compass arrow and GPS guide you along the route from one stop to the next (your position never
+      leaves the phone); you confirm each arrival and the card opens with a photo and a short history. Texts in Italian, English, Spanish, French and German, plus printable
       A3 posters with a QR code.
-    it: Un tour a piedi di 14 tappe e 2,1 km pensato per gli studenti internazionali, dal centro ottocentesco al
-      Castello Monforte. La mappa mostra il percorso e la tua posizione GPS in tempo reale (che non lascia il
-      telefono); vicino a ogni tappa si apre la scheda con foto e storia. Testi in italiano, inglese, spagnolo,
+    it: Un tour a piedi di 14 tappe e 1,8 km pensato per gli studenti internazionali, dal centro ottocentesco al
+      Castello Monforte. Una freccia con bussola e GPS ti guida lungo il percorso da una tappa all'altra (la
+      posizione non lascia il telefono); confermi l'arrivo e si apre la scheda con foto e storia. Testi in italiano, inglese, spagnolo,
       francese e tedesco, con locandine A3 da stampare con QR code.
-    es: Una ruta a pie de 14 paradas y 2,1 km pensada para estudiantes internacionales, del centro decimonónico al
-      Castillo Monforte. El mapa muestra el recorrido y tu posición GPS en tiempo real (que no sale del teléfono);
-      cerca de cada parada se abre su ficha con foto e historia. Textos en italiano, inglés, español, francés y
+    es: Una ruta a pie de 14 paradas y 1,8 km pensada para estudiantes internacionales, del centro decimonónico al
+      Castillo Monforte. Una flecha con brújula y GPS te guía por el recorrido de una parada a la siguiente (tu
+      posición no sale del teléfono); confirmas la llegada y se abre la ficha con foto e historia. Textos en italiano, inglés, español, francés y
       alemán, con carteles A3 imprimibles con código QR.
   stack: MapLibre GL · OpenStreetMap · Geolocation API · Wikimedia Commons · Python
   image: assets/portfolio/tour-campobasso.jpg
