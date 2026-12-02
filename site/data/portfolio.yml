@@ -1,5 +1,43 @@
 # Portfolio — interactive maps and dashboards (non-research products that show the toolkit).
 # Language-dependent fields use {en, it, es}. Order = display order. The first link makes the whole card clickable.
+- id: tour-campobasso
+  status: published
+  status_label:
+    en: Live · 2026
+    it: Online · 2026
+    es: En línea · 2026
+  title:
+    en: Campobasso on foot — a GPS walking tour of the old town
+    it: Campobasso a piedi — tour del centro storico con GPS
+    es: Campobasso a pie — ruta por el casco antiguo con GPS
+  summary:
+    en: A 14-stop, 2.1 km walking tour for international students, from the 19th-century centre up to Monforte
+      Castle. The map shows the route and your live GPS position (it never leaves the phone); near each stop its card
+      opens with a photo and a short history. Texts in Italian, English, Spanish, French and German, plus printable
+      A3 posters with a QR code.
+    it: Un tour a piedi di 14 tappe e 2,1 km pensato per gli studenti internazionali, dal centro ottocentesco al
+      Castello Monforte. La mappa mostra il percorso e la tua posizione GPS in tempo reale (che non lascia il
+      telefono); vicino a ogni tappa si apre la scheda con foto e storia. Testi in italiano, inglese, spagnolo,
+      francese e tedesco, con locandine A3 da stampare con QR code.
+    es: Una ruta a pie de 14 paradas y 2,1 km pensada para estudiantes internacionales, del centro decimonónico al
+      Castillo Monforte. El mapa muestra el recorrido y tu posición GPS en tiempo real (que no sale del teléfono);
+      cerca de cada parada se abre su ficha con foto e historia. Textos en italiano, inglés, español, francés y
+      alemán, con carteles A3 imprimibles con código QR.
+  stack: MapLibre GL · OpenStreetMap · Geolocation API · Wikimedia Commons · Python
+  image: assets/portfolio/tour-campobasso.jpg
+  links:
+  - label:
+      en: Start the tour
+      it: Apri il tour
+      es: Abrir la ruta
+    url: https://agapitosantangelo.github.io/tour-campobasso/
+  - label:
+      en: Poster (PDF)
+      it: Locandina (PDF)
+      es: Cartel (PDF)
+    url: https://agapitosantangelo.github.io/tour-campobasso/locandina-it.pdf
+  - label: GitHub
+    url: https://github.com/agapitosantangelo/tour-campobasso
 - id: nightlights
   status: published
   status_label:
