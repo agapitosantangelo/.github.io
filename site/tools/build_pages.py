@@ -335,6 +335,8 @@ def gen_portfolio(lang, t):
     """Portfolio: schede con anteprima per mappe e dashboard (data/portfolio.yml)."""
     h = [f'<p class="lead">{t["portfolio_lead"]}</p>', '<div class="portfolio-grid">']
     for p in load("portfolio"):
+        if p.get("hidden"):          # kept in the YAML, not shown on the page
+            continue
         h.append(f'<article class="portfolio-card" id="{p["id"]}">')
         # la prima URL rende cliccabili anteprima e titolo (card intera)
         first = L(p["links"][0]["url"], lang) if p.get("links") else None

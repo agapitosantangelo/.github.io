@@ -1,6 +1,8 @@
 # Portfolio — interactive maps and dashboards (non-research products that show the toolkit).
 # Language-dependent fields use {en, it, es}. Order = display order. The first link makes the whole card clickable.
+# `hidden: true` keeps an entry here but leaves its card off the page (the linked app stays online).
 - id: tour-campobasso
+  hidden: true
   status: published
   status_label:
     en: Live · 2026
