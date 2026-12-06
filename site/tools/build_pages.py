@@ -24,6 +24,7 @@ T = {  # etichette d'interfaccia
         "targeted": "Corsi mirati e lezioni", "experience": "Esperienza professionale",
         "education": "Istruzione", "awards": "Riconoscimenti e affiliazioni",
         "training": "Formazione avanzata",
+        "portfolio_home": "Mappe e dashboard", "portfolio_all": "Tutto il portfolio →", "current_pos": "Posizione attuale", "past_pos": "Incarichi precedenti", "visiting": "Visiting", "details": "Dettagli",
         "updates_title": "Aggiornamenti recenti", "all_updates": "Tutti gli aggiornamenti →",
         "filter_all": "Tutti", "filters": {"policy-evaluation": "Policy evaluation",
         "digital-methods": "Metodi digitali", "health": "Sanità", "territorial": "Territorio",
@@ -36,6 +37,8 @@ T = {  # etichette d'interfaccia
         "footer_title": "Contatti",
         "portfolio_lead": "Mappe interattive e dashboard costruite sui dati della mia ricerca: prodotti, non paper, che mostrano gli strumenti che uso.",
         "doi_label": "DOI",
+        "tag_peer": "Rivista", "tag_wp": "Working paper", "tag_conf": "Conferenza",
+        "footer_org": "Università del Molise, Dipartimento di Economia",
     },
     "en": {
         "peer": "Peer-reviewed publications", "wp": "Working papers",
@@ -45,6 +48,7 @@ T = {  # etichette d'interfaccia
         "targeted": "Targeted training & lectures", "experience": "Professional experience",
         "education": "Education", "awards": "Awards & memberships",
         "training": "Advanced training",
+        "portfolio_home": "Maps and dashboards", "portfolio_all": "Full portfolio →", "current_pos": "Current position", "past_pos": "Past positions", "visiting": "Visiting", "details": "Details",
         "updates_title": "Recent updates", "all_updates": "All updates →",
         "jmp_section": "Job Market Paper", "jmp_page": "Paper page", "abstract": "Abstract",
         "filter_label": "Filter by topic:", "filter_aria": "Topic filters",
@@ -54,18 +58,21 @@ T = {  # etichette d'interfaccia
         "footer_title": "Contact",
         "portfolio_lead": "Interactive maps and dashboards built on my research data: products, not papers, that show the tools I work with.",
         "doi_label": "DOI",
+        "tag_peer": "Peer-reviewed", "tag_wp": "Working paper", "tag_conf": "Conference",
+        "footer_org": "University of Molise, Department of Economics",
         "filter_all": "All", "filters": {"policy-evaluation": "Policy evaluation",
         "digital-methods": "Digital methods", "health": "Health", "territorial": "Territorial",
         "innovation": "Innovation", "institutions": "Institutions"},
     },
     "es": {
-        "peer": "Publicaciones peer-reviewed", "wp": "Working papers",
+        "peer": "Publicaciones con revisión por pares", "wp": "Working papers",
         "confpapers": "Contribuciones a congresos", "under_review": "En revisión",
         "jmp": "Job Market Paper", "project_link": "Proyecto relacionado",
         "philosophy": "Filosofía docente", "university": "Docencia universitaria",
-        "targeted": "Formaciones específicas y charlas", "experience": "Experiencia profesional",
+        "targeted": "Formación específica y clases", "experience": "Experiencia profesional",
         "education": "Formación", "awards": "Reconocimientos y afiliaciones",
         "training": "Formación avanzada",
+        "portfolio_home": "Mapas y paneles", "portfolio_all": "Todo el portafolio →", "current_pos": "Cargo actual", "past_pos": "Cargos anteriores", "visiting": "Estancias", "details": "Detalles",
         "updates_title": "Actualizaciones recientes", "all_updates": "Todas las actualizaciones →",
         "jmp_section": "Job Market Paper", "jmp_page": "Página del paper", "abstract": "Abstract",
         "filter_label": "Filtra por tema:", "filter_aria": "Filtros por tema",
@@ -75,11 +82,24 @@ T = {  # etichette d'interfaccia
         "footer_title": "Contacto",
         "portfolio_lead": "Mapas interactivos y paneles construidos sobre los datos de mi investigación: productos, no artículos, que muestran las herramientas que utilizo.",
         "doi_label": "DOI",
+        "tag_peer": "Revista", "tag_wp": "Working paper", "tag_conf": "Congreso",
+        "footer_org": "Universidad de Molise, Departamento de Economía",
         "filter_all": "Todos", "filters": {"policy-evaluation": "Policy evaluation",
         "digital-methods": "Métodos digitales", "health": "Sanidad", "territorial": "Territorio",
         "innovation": "Innovación", "institutions": "Instituciones"},
     },
 }
+
+
+# immagine principale della pagina: niente lazy, così il browser la chiede per prima
+CARICA_SUBITO = 'loading="eager" fetchpriority="high"'
+
+
+def dimensioni(path):
+    """Larghezza e altezza di un'immagine, per evitare spostamenti del layout."""
+    from PIL import Image
+    with Image.open(path) as im:
+        return im.size
 
 
 def L(v, lang):
@@ -124,7 +144,7 @@ def project_title(pid, lang):
 
 def pub_entry(p, lang, t, in_evidenza=False):
     tagcls = {"peer-reviewed": "peer", "working-paper": "wp"}.get(p["type"], "")
-    taglbl = {"peer-reviewed": "Peer-reviewed", "working-paper": "Working paper"}[p["type"]]
+    taglbl = {"peer-reviewed": t["tag_peer"], "working-paper": t["tag_wp"]}[p["type"]]
     topics = " ".join(p.get("topics") or [])
     # id stabile: ancorabile da CV, email e JSON-LD
     h = [f'<li class="entry" id="pub-{p["id"]}" data-topics="{topics}">'
@@ -183,7 +203,7 @@ def gen_research(lang, t):
     h.append('<ul class="entries">')
     for c in cps:
         ctopics = " ".join(c.get("topics") or [])
-        h.append(f'<li class="entry" data-topics="{ctopics}"><span class="entry-tag conf">Conference</span>'
+        h.append(f'<li class="entry" id="conf-{c["id"]}" data-topics="{ctopics}"><span class="entry-tag conf">{t["tag_conf"]}</span>'
                  f'{esc(c["authors"])} ({c["year"]}). <span class="entry-title">{esc(c["title"].rstrip("."))}.</span>'
                  f'<span class="entry-venue">{esc(L(c.get("venue"), lang))}.{links_html(c.get("links"), lang=lang)}</span></li>')
     h.append("</ul>")
@@ -234,8 +254,10 @@ def gen_talks(lang, t):
                      + (links_html([{"label": "Link", "url": tk["link"]}], lang=lang) if tk.get("link") else "")
                      + "</span>")
             for ph in tk.get("photos") or []:
-                h.append(f'<figure class="entry-photo"><img src="../assets/photos/{os.path.basename(ph["src"])}" '
-                         f'alt="{esc(L(ph.get("alt"), lang))}" loading="lazy">'
+                nome = os.path.basename(ph["src"])
+                w, hh = dimensioni(os.path.join(ROOT, "assets", "photos", nome))
+                h.append(f'<figure class="entry-photo"><img src="../assets/photos/{nome}" '
+                         f'alt="{esc(L(ph.get("alt"), lang))}" loading="lazy" width="{w}" height="{hh}">'
                          f'<figcaption>{esc(L(ph.get("caption"), lang))}</figcaption></figure>')
             h.append("</li>")
         h.append("</ul>")
@@ -267,6 +289,25 @@ def gen_teaching(lang, t):
     return "\n".join(h)
 
 
+def news_body(n, lang, breve=False):
+    """Testo di una notizia con il link sull'invito finale ("Esplorala →").
+    breve: nella home si usa il campo short, una riga alla Sant'Anna."""
+    body = esc(L(n["short"] if breve and n.get("short") else n["body"], lang))
+    link = n.get("link")
+    if link:
+        url = L(link, lang)
+        testa, punto, cta = body.rpartition(". ")
+        if punto and cta.endswith("→"):
+            # "…nel browser. Esplorala →": il link è "Esplorala", non la freccia
+            body = f'{testa}. <a href="{url}">{cta.rstrip(" →")} →</a>'
+        else:
+            body += f' <a href="{url}">→</a>'
+    return body
+
+
+RECENTI = 5  # notizie nella lista "Recenti" della home
+
+
 def gen_news(lang, t, limit=None):
     news = load("news")
     h = ['<div class="updates">']
@@ -275,16 +316,7 @@ def gen_news(lang, t, limit=None):
         news = news[:limit]
         h.append(f'<p class="updates-title">{t["updates_title"]}</p>')
     for n in news:
-        body = esc(L(n["body"], lang))
-        link = n.get("link")
-        if link:
-            url = L(link, lang)
-            testa, punto, cta = body.rpartition(". ")
-            if punto and cta.endswith("→"):
-                # "…nel browser. Esplorala →": il link è "Esplorala", non la freccia
-                body = f'{testa}. <a href="{url}">{cta.rstrip(" →")} →</a>'
-            else:
-                body += f' <a href="{url}">→</a>'
+        body = news_body(n, lang)
         h.append(f'<div class="update"><span class="quando">{esc(L(n["date_label"], lang))}</span>'
                  f'<span class="cosa">{body}</span></div>')
     if limit:
@@ -293,20 +325,38 @@ def gen_news(lang, t, limit=None):
     return "\n".join(h)
 
 
+def exp_item(e, lang, t, aperto):
+    """Una riga della Vitae: date, ruolo, ente; descrizione in vista o richiudibile."""
+    cur = " current" if e.get("current") else ""
+    org = esc(L(e["org"], lang))
+    if e.get("org_url"):
+        org = f'<a href="{L(e["org_url"], lang)}">{org}</a>'
+    dettagli = (f'<p class="exp-desc">{esc(L(e["description"], lang))}</p>'
+                f'<div class="exp-keywords">{esc(L(e.get("keywords"), lang) or "")}</div>')
+    if not aperto:
+        # alla Resce: la Vitae si legge per date e ruoli, il resto si apre a richiesta
+        dettagli = f'<details class="exp-more"><summary>{t["details"]}</summary>{dettagli}</details>'
+    return (f'<div class="exp-item" id="{e["id"]}"><div class="exp-date{cur}">{esc(L(e["period"], lang))}</div><div>'
+            f'<span class="exp-role">{esc(L(e["role"], lang))}</span>'
+            f'<div class="exp-org">{org}</div>{dettagli}</div></div>')
+
+
 def gen_about(lang, t):
     d = load("experience")
-    h = [f"<h2>{t['experience']}</h2>", '<div class="timeline">']
-    for e in d["experience"]:
-        cur = " current" if e.get("current") else ""
-        org = esc(L(e["org"], lang))
-        if e.get("org_url"):
-            org = f'<a href="{L(e["org_url"], lang)}">{org}</a>'
-        h.append(f'<div class="exp-item" id="{e["id"]}"><div class="exp-date{cur}">{esc(L(e["period"], lang))}</div><div>'
-                 f'<span class="exp-role">{esc(L(e["role"], lang))}</span>'
-                 f'<div class="exp-org">{org}</div>'
-                 f'<p class="exp-desc">{esc(L(e["description"], lang))}</p>'
-                 f'<div class="exp-keywords">{esc(L(e.get("keywords"), lang) or "")}</div></div></div>')
+    attuali = [e for e in d["experience"] if e.get("current")]
+    passati = [e for e in d["experience"] if not e.get("current")]
+    h = [f"<h2>{t['current_pos']}</h2>", '<div class="timeline current-position">']
+    h += [exp_item(e, lang, t, aperto=True) for e in attuali]
+    h += ["</div>", f"<h2>{t['past_pos']}</h2>", '<div class="timeline">']
+    h += [exp_item(e, lang, t, aperto=False) for e in passati]
     h.append("</div>")
+    if d.get("visiting"):
+        h += [f"<h2>{t['visiting']}</h2>", '<div class="timeline">']
+        for v in d["visiting"]:
+            h.append(f'<div class="exp-item"><div class="exp-date">{esc(L(v["period"], lang))}</div><div>'
+                     f'<span class="exp-role">{esc(L(v["institution"], lang))}</span>'
+                     f'<div class="exp-org">{esc(L(v["notes"], lang))}</div></div></div>')
+        h.append("</div>")
     h.append(f"<h2>{t['education']}</h2>")
     h.append('<div class="timeline">')
     for e in d["education"]:
@@ -331,12 +381,28 @@ def gen_about(lang, t):
     return "\n".join(h)
 
 
+PORTFOLIO_HOME = 4  # mappe e dashboard mostrate nella home
+
+
+def gen_portfolio_home(lang, t):
+    """Striscia della home: le ultime mappe e dashboard, immagine e titolo."""
+    h = [f'<h2>{t["portfolio_home"]}</h2>', '<div class="portfolio-strip">']
+    for p in [p for p in load("portfolio") if not p.get("hidden")][:PORTFOLIO_HOME]:
+        url = L(p["links"][0]["url"], lang)
+        # div attorno al link: da solo Pandoc lo chiuderebbe in un <p> e la griglia salterebbe
+        titolo = L(p["title"], lang).split(" — ")[0]
+        h.append(f'<div class="strip-card"><a href="{url}">'
+                 f'<img src="../{p["image"]}" alt="" loading="lazy" width="880" height="550">'
+                 f'<span class="strip-title">{esc(titolo)}</span></a></div>')
+    h += ['</div>', f'<p class="hero-more"><a href="portfolio.html">{t["portfolio_all"]}</a></p>']
+    return "\n".join(h)
+
+
 def gen_portfolio(lang, t):
     """Portfolio: schede con anteprima per mappe e dashboard (data/portfolio.yml)."""
     h = [f'<p class="lead">{t["portfolio_lead"]}</p>', '<div class="portfolio-grid">']
-    for p in load("portfolio"):
-        if p.get("hidden"):          # kept in the YAML, not shown on the page
-            continue
+    visibili = [p for p in load("portfolio") if not p.get("hidden")]  # hidden: kept in the YAML only
+    for n, p in enumerate(visibili):
         h.append(f'<article class="portfolio-card" id="{p["id"]}">')
         # la prima URL rende cliccabili anteprima e titolo (card intera)
         first = L(p["links"][0]["url"], lang) if p.get("links") else None
@@ -344,7 +410,7 @@ def gen_portfolio(lang, t):
         if first:
             title = f'<a class="card-link" href="{first}">{title}</a>'
         if p.get("image"):
-            img = f'<img src="../{p["image"]}" alt="{esc(L(p["title"], lang))}" loading="lazy" width="1200" height="750">'
+            img = f'<img src="../{p["image"]}" alt="{esc(L(p["title"], lang))}" {CARICA_SUBITO if n == 0 else 'loading="lazy"'} width="880" height="550">'
             h.append(f'<a class="card-img" href="{first}" tabindex="-1" aria-hidden="true">{img}</a>' if first else img)
         h.append('<div class="portfolio-body">')
         h.append(f'<div class="project-header"><h2 class="project-title">{title}</h2>'
@@ -400,7 +466,7 @@ def gen_hero(lang, t):
     # div e non <aside>: Quarto sposta gli <aside> nella colonna a margine
     h = ['<div class="hero-es">',
          '<div class="hero-es-side">',
-         f'<img class="ritratto" src="{d["photo"]}" alt="{esc(L(d["photo_alt"], lang))}" width="720" height="720">',
+         f'<img class="ritratto" src="{d["photo"]}" alt="{esc(L(d["photo_alt"], lang))}" width="400" height="400" {CARICA_SUBITO}>',
          f'<p class="side-nome">{esc(d["name"])}</p>',
          f'<p class="side-aree">{aree}</p>',
          f'<ul class="side-links">{links}</ul>',
@@ -416,15 +482,28 @@ def gen_hero(lang, t):
          f'<p class="lead-bio">{esc(L(d["lead"], lang))}</p>',
          '<hr>',
          bio,
+         f'<p class="partners">{esc(L(d["partners"], lang))}</p>' if d.get("partners") else "",
+         # alla Sant'Anna: ricerca in corso, poi una lista asciutta di novità
+         f'<h2 class="hero-h2">{esc(L(d["current_title"], lang))}</h2>',
+         f'<p>{esc(L(d["current"], lang))}</p>',
+         f'<p class="hero-more"><a href="research.html">{esc(L(d["current_link"], lang))}</a></p>',
+         '<hr>',
+         f'<h2 class="hero-h2">{esc(L(d["recent_title"], lang))}</h2>',
+         '<ul class="recenti">' + "".join(
+             f'<li><span class="quando">{esc(L(n["date_label"], lang))}</span> {news_body(n, lang, breve=True)}</li>'
+             for n in load("news")[:RECENTI]) + '</ul>',
+         f'<p class="hero-more"><a href="news.html">{t["all_updates"]}</a></p>',
          '</div>',
          '</div>']
+    # niente righe vuote: in Markdown chiuderebbero il blocco HTML a metà
+    h = [r for r in h if r]
     # JSON-LD Person: così i motori "capiscono" chi è e collegano i profili
     person = {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Agapito Emanuele Santangelo",
         "alternateName": "Agapito E. Santangelo",
-        "jobTitle": L(d["affiliazione"], lang).split(" — ")[0],
+        "jobTitle": {"it": "Economista applicato", "en": "Applied economist", "es": "Economista aplicado"}[lang],
         "affiliation": {"@type": "Organization", "name": "Università del Molise"},
         "url": f"https://agapitosantangelo.github.io/{lang}/",
         "image": "https://agapitosantangelo.github.io/assets/profile.jpg",
@@ -448,7 +527,7 @@ def gen_footer(lang, t):
     return ('<footer class="site-footer"><div class="footer-inner">'
             f'<p class="footer-title">{t["footer_title"]}</p>'
             f'<p class="footer-blurb"><a href="mailto:emanuele.santangelo@unimol.it">'
-            'emanuele.santangelo@unimol.it</a> · Università del Molise, Dipartimento di Economia</p>'
+            f'emanuele.santangelo@unimol.it</a> · {t["footer_org"]}</p>'
             f'<ul class="footer-links">{links}</ul>'
             '<p class="footer-copy">© 2026 Agapito Emanuele Santangelo</p>'
             '</div></footer>')
@@ -464,14 +543,13 @@ def main():
             "talks": gen_talks, "teaching": gen_teaching,
             "about": gen_about, "dissemination": gen_dissemination,
             "hero": gen_hero, "footer": gen_footer, "portfolio": gen_portfolio,
+            "portfolio-home": gen_portfolio_home,
         }
         for name, fn in pages.items():
             with open(os.path.join(out, name + ".html"), "w") as f:
                 f.write(fn(lang, t))
         with open(os.path.join(out, "news.html"), "w") as f:
             f.write(gen_news(lang, t))
-        with open(os.path.join(out, "updates.html"), "w") as f:
-            f.write(gen_news(lang, t, limit=3))
         print(f"[build_pages] {lang}: {len(pages) + 2} frammenti generati")
 
 

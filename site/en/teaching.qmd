@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-description: "University teaching and targeted training: economics, econometrics and data analysis — University of Molise and professional courses."
+description: "University teaching and targeted training in economics, econometrics and data analysis at the University of Molise and in professional courses."
 ---
 
 {{< include ../_generated/en/teaching.html >}}

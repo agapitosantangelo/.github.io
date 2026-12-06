@@ -1,6 +1,6 @@
 ---
 title: "Chi sono"
-description: "Chi sono: percorso professionale e accademico — dottorato in Economia (Doctor Europaeus), assegni di ricerca e visiting a València."
+description: "Chi sono: dottorato in Economia (Doctor Europaeus), project management di SAGE-Rise all'Università del Molise, borse e assegni di ricerca, visiting a València."
 ---
 
 {{< include ../_generated/it/about.html >}}

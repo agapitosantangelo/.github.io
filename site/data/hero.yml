@@ -20,41 +20,60 @@ areas:
   en: Satellite & geospatial data
   es: Datos satelitales & geoespaciales
 affiliazione:
-  it: Economista applicato · PhD — Università del Molise
-  en: Applied economist · PhD — University of Molise
-  es: Economista aplicado · PhD — Universidad de Molise
+  it: PhD in Economia · Università del Molise
+  en: PhD in Economics · University of Molise
+  es: Doctor en Economía · Universidad de Molise
 lead:
   it: 'Sono un economista applicato: valuto le politiche pubbliche con inferenza causale, dati digitali e satellitari, machine learning.'
   en: 'I am an applied economist: I evaluate public policies with causal inference, digital and satellite data, and machine learning.'
   es: 'Soy un economista aplicado: evalúo políticas públicas con inferencia causal, datos digitales y satelitales, y machine learning.'
 bio:
-- it: Gran parte del mio lavoro recente studia come la digitalizzazione trasforma il settore pubblico — dai fondi di coesione europei ai servizi digitali dei comuni — con disegni difference-in-differences,
-    dati panel e tracce digitali d'archivio. Mi occupo anche di sanità, istituzioni e dinamiche territoriali.
-  en: Much of my recent work studies how digitalisation transforms the public sector — from EU cohesion funds to municipal digital services — using difference-in-differences designs, panel data and archived
-    web traces. I also work on health, institutions and territorial dynamics.
-  es: Gran parte de mi trabajo reciente estudia cómo la digitalización transforma el sector público — de los fondos de cohesión europeos a los servicios digitales municipales — con diseños difference-in-differences,
-    datos de panel y trazas digitales de archivo. También trabajo sobre sanidad, instituciones y dinámicas territoriales.
-- it: 'Da ultimo ho aperto una linea di ricerca geospaziale: ho costruito un panel di tutti i 7.900 comuni italiani a partire da venti famiglie di fonti satellitari e amministrative — luci notturne VIIRS,
-    GHSL, ESA WorldCover, Hansen Global Forest Change, MODIS, Sentinel-5P, ERA5-Land — estratte via Earth Engine con pipeline riproducibili. Con Nicola Caravaggio e Giuliano Resce ho sviluppato inoltre il MESWI,
-    l''indice di benessere equo e sostenibile dei comuni italiani: 49 indicatori in 12 domini, da fonti statistiche e amministrative.'
-  en: 'More recently I opened a geospatial research line: I built a panel of all 7,900 Italian municipalities from twenty families of satellite and administrative sources — VIIRS night-time lights, GHSL,
-    ESA WorldCover, Hansen Global Forest Change, MODIS, Sentinel-5P, ERA5-Land — extracted through Earth Engine with reproducible pipelines. With Nicola Caravaggio and Giuliano Resce I also developed the MESWI,
-    an equitable and sustainable well-being index for every Italian municipality: 49 indicators across 12 domains, drawn from statistical and administrative sources.'
-  es: 'Más recientemente abrí una línea de investigación geoespacial: he construido un panel de los 7.900 municipios italianos a partir de veinte familias de fuentes satelitales y administrativas — luces
-    nocturnas VIIRS, GHSL, ESA WorldCover, Hansen Global Forest Change, MODIS, Sentinel-5P, ERA5-Land — extraídas mediante Earth Engine con pipelines reproducibles. Con Nicola Caravaggio y Giuliano Resce he desarrollado además el MESWI,
-    un índice de bienestar equitativo y sostenible para todos los municipios italianos: 49 indicadores en 12 dominios, a partir de fuentes estadísticas y administrativas.'
-- it: 'Lavoro inoltre come Data Analysis Strategist per Instant Analytics, applicando text mining e machine learning al monitoraggio in tempo reale di fenomeni socioeconomici: un complemento utile alla
-    ricerca accademica, perché mostra come questi metodi si comportano nella pratica.'
-  en: 'I also work as a Data Analysis Strategist at Instant Analytics, applying text mining and machine learning to real-time monitoring of socioeconomic phenomena: a useful complement to my academic research,
-    because it shows how these methods behave in practice.'
-  es: 'Trabajo además como Data Analysis Strategist en Instant Analytics, aplicando text mining y machine learning al seguimiento en tiempo real de fenómenos socioeconómicos: un complemento útil a mi investigación
-    académica, porque muestra cómo se comportan estos métodos en la práctica.'
+- it: Il mio lavoro chiede se la spesa pubblica cambia ciò che le amministrazioni locali offrono ai cittadini, dai fondi di coesione europei ai programmi nazionali di digitalizzazione, dalla sanità
+    ai trasporti. Uso soprattutto disegni difference-in-differences su panel di comuni, costruiti spesso da archivi del web, social media e immagini satellitari.
+  en: My work asks whether public spending changes what local governments deliver to citizens, from EU cohesion funds and national digitalisation programmes to health and transport. I mostly use
+    difference-in-differences designs on panels of municipalities, often built from archived web pages, social media and satellite images.
+  es: Mi trabajo se pregunta si el gasto público cambia lo que las administraciones locales ofrecen a los ciudadanos, de los fondos de cohesión europeos y los programas nacionales de digitalización
+    a la sanidad y el transporte. Uso sobre todo diseños difference-in-differences sobre paneles de municipios, construidos a menudo con archivos de la web, redes sociales e imágenes satelitales.
+- it: Da settembre 2026 sono project manager del WP5 di SAGE-Rise all'Università del Molise, che costruisce una dashboard territoriale sull'accesso ai servizi essenziali nelle comunità che invecchiano.
+    Sono anche fondatore e CFO di Instant Analytics, spin-off dell'ateneo.
+  en: Since September 2026 I have been project manager of work package 5 of SAGE-Rise at the University of Molise, which builds a territorial dashboard on access to essential services in ageing communities.
+    I am also founder and CFO of Instant Analytics, a University of Molise spin-off.
+  es: Desde septiembre de 2026 soy project manager del WP5 de SAGE-Rise en la Universidad de Molise, que construye un panel territorial sobre el acceso a los servicios esenciales en comunidades que envejecen.
+    Soy también fundador y CFO de Instant Analytics, spin-off de la universidad.
 - it: Ho conseguito il dottorato in Economia all'Università del Molise con menzione Doctor Europaeus, con un periodo da visiting scholar alla Universitat Politècnica de València. Sono revisore per sei riviste,
     fra cui The Annals of Regional Science, Italian Economic Journal e PLOS ONE.
   en: I hold a PhD in Economics from the University of Molise with the Doctor Europaeus distinction, including a visiting period at the Universitat Politècnica de València. I referee for six journals, including
     The Annals of Regional Science, the Italian Economic Journal and PLOS ONE.
   es: Soy doctor en Economía por la Universidad de Molise con mención Doctor Europaeus, con una estancia como visiting scholar en la Universitat Politècnica de València. Soy revisor de seis revistas, entre
     ellas The Annals of Regional Science, Italian Economic Journal y PLOS ONE.
+# Riga alla Resce: con chi e per chi è stato fatto il lavoro (solo enti documentati in experience/projects)
+partners:
+  it: 'Ho lavorato in progetti finanziati o svolti con il Ministero dell''Università e della Ricerca (PRIN 2022, SAGE-It), la Regione Lazio (Nucleo Conti Pubblici Territoriali) e l''International Center for Tropical Agriculture (CGIAR).'
+  en: 'I have worked on projects funded by or carried out with the Italian Ministry of University and Research (PRIN 2022, SAGE-It), Regione Lazio (Territorial Public Accounts Unit) and the International Center for Tropical Agriculture (CGIAR).'
+  es: 'He trabajado en proyectos financiados o realizados con el Ministerio italiano de Universidad e Investigación (PRIN 2022, SAGE-It), la Región del Lacio (Unidad de Cuentas Públicas Territoriales) y el International Center for Tropical Agriculture (CGIAR).'
+# Blocco "Current research" alla Sant'Anna
+current_title:
+  it: Ricerca in corso
+  en: Current research
+  es: Investigación en curso
+current:
+  it: 'Sto costruendo un panel di tutti i circa 7.900 comuni italiani da venti famiglie di fonti satellitari e amministrative (luci notturne VIIRS, GHSL, ESA WorldCover, Hansen Global Forest Change,
+    MODIS, Sentinel-5P, ERA5-Land) per valutare le politiche territoriali dove le statistiche ufficiali arrivano tardi o a una scala troppo grossa. Un primo lavoro usa le luci notturne per valutare la
+    Strategia nazionale per le aree interne; con Nicola Caravaggio e Giuliano Resce ho costruito il MESWI, un indice di benessere equo e sostenibile per ogni comune.'
+  en: 'I am building a panel of Italy''s roughly 7,900 municipalities from twenty families of satellite and administrative sources (VIIRS night-time lights, GHSL, ESA WorldCover, Hansen Global Forest
+    Change, MODIS, Sentinel-5P, ERA5-Land) to evaluate place-based policies where official statistics arrive late or at too coarse a scale. A first paper uses night-time lights to evaluate the National
+    Strategy for Inner Areas; with Nicola Caravaggio and Giuliano Resce I built the MESWI, an equitable and sustainable well-being index for every municipality.'
+  es: 'Estoy construyendo un panel de los cerca de 7.900 municipios italianos a partir de veinte familias de fuentes satelitales y administrativas (luces nocturnas VIIRS, GHSL, ESA WorldCover, Hansen
+    Global Forest Change, MODIS, Sentinel-5P, ERA5-Land) para evaluar políticas territoriales donde las estadísticas oficiales llegan tarde o a una escala demasiado gruesa. Un primer trabajo usa las luces
+    nocturnas para evaluar la Estrategia nacional para las áreas internas; con Nicola Caravaggio y Giuliano Resce construí el MESWI, un índice de bienestar equitativo y sostenible para cada municipio.'
+current_link:
+  it: Tutte le pubblicazioni e i paper →
+  en: Explore research and papers →
+  es: Todas las publicaciones y los trabajos →
+recent_title:
+  it: Recenti
+  en: Recent
+  es: Recientes
 links:
 - icon: email
   label: Email

@@ -1,6 +1,6 @@
 ---
 title: "Docencia"
-description: "Docencia universitaria y formación específica: economía, econometría y análisis de datos — Universidad de Molise y cursos profesionales."
+description: "Docencia universitaria y formación específica en economía, econometría y análisis de datos en la Universidad de Molise y en cursos profesionales."
 ---
 
 {{< include ../_generated/es/teaching.html >}}

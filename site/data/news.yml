@@ -1,10 +1,29 @@
 # News items — newest first.
+- id: layers
+  date: 2026-12
+  date_label:
+    en: Dec 2026
+    it: Dic 2026
+    es: Dic 2026
+  short:
+    en: 'New in the Portfolio: Italy in Layers, one 3D column per km². Explore it →'
+    it: 'Nuovo nel Portfolio: l''Italia a strati, una colonna 3D per ogni km². Esplorala →'
+    es: 'Nuevo en el Portafolio: Italia por capas, una columna 3D por km². Explórala →'
+  body:
+    en: 'New in the Portfolio: Italy in Layers, the country drawn as 303,000 columns, one per km² of the 2021 census grid, in seven layers from terrain and residents to night light, air quality and the land where nobody lives. Explore it →'
+    it: 'Nuovo nel Portfolio: l''Italia a strati, il Paese disegnato come 303 mila colonne, una per km² della griglia del censimento 2021, in sette strati, dal terreno e i residenti alla luce notturna, l''aria e la terra dove non vive nessuno. Esplorala →'
+    es: 'Nuevo en el Portafolio: Italia por capas, el país dibujado como 303.000 columnas, una por km² de la cuadrícula del censo de 2021, en siete capas, del terreno y los residentes a la luz nocturna, el aire y la tierra donde no vive nadie. Explórala →'
+  link: https://agapitosantangelo.github.io/layers/
 - id: reach-observatory
   date: 2026-11
   date_label:
     en: Nov 2026
     it: Nov 2026
     es: Nov 2026
+  short:
+    en: 'New in the Portfolio: the Reach Observatory, car access to hospitals, schools and stations for every municipality. Explore it →'
+    it: 'Nuovo nel Portfolio: l''Osservatorio raggiungibilità, l''accesso in auto a ospedali, scuole e stazioni per ogni comune. Esploralo →'
+    es: 'Nuevo en el Portafolio: el Observatorio de accesibilidad, el acceso en coche a hospitales, institutos y estaciones de cada municipio. Explóralo →'
   body:
     en: 'New in the Portfolio: the Reach Observatory, a chronotrains-style map of car access to hospitals, upper-secondary schools and railway stations for all 7,896 Italian municipalities: pick a municipality, drag the threshold and see what it reaches, route by route. Explore it →'
     it: 'Nuovo nel Portfolio: l''Osservatorio raggiungibilità, una mappa in stile chronotrains dell''accesso in auto a ospedali, scuole superiori e stazioni per tutti i 7.896 comuni italiani: scegli un comune, muovi la soglia e guarda cosa raggiunge, tratta per tratta. Esploralo →'
@@ -16,6 +35,10 @@
     en: Nov 2026
     it: Nov 2026
     es: Nov 2026
+  short:
+    en: 'New in the Portfolio: the Climate Observatory, seventy-five years of climate for every municipality. Explore it →'
+    it: 'Nuovo nel Portfolio: l''Osservatorio clima, settantacinque anni di clima per ogni comune. Esploralo →'
+    es: 'Nuevo en el Portafolio: el Observatorio del clima, setenta y cinco años de clima de cada municipio. Explóralo →'
   body:
     en: 'New in the Portfolio: the Climate Observatory, seventy-five years of temperature, precipitation and snowfall for all 7,903 Italian municipalities from ERA5-Land, as anomalies against 1961–1990, with warming by elevation band and region. Explore it →'
     it: 'Nuovo nel Portfolio: l''Osservatorio clima, settantacinque anni di temperatura, precipitazione e neve per tutti i 7.903 comuni italiani da ERA5-Land, come anomalie rispetto al 1961–1990, con il riscaldamento per fascia altimetrica e regione. Esploralo →'
@@ -27,6 +50,10 @@
     en: Nov 2026
     it: Nov 2026
     es: Nov 2026
+  short:
+    en: 'New in the Portfolio: a story map of the 2023 Emilia-Romagna flood seen from space. Explore it →'
+    it: 'Nuovo nel Portfolio: l''alluvione del 2023 in Emilia-Romagna vista dallo spazio. Esplorala →'
+    es: 'Nuevo en el Portafolio: la inundación de 2023 en Emilia-Romaña vista desde el espacio. Explórala →'
   body:
     en: 'New in the Portfolio: Reading a flood from space, a story map on the May 2023 Emilia-Romagna flood, from Maxar before/after imagery and a sediment mask validated against Copernicus EMS to building exposure and house-price effects by OMI zone. Explore it →'
     it: 'Nuovo nel Portfolio: Leggere un''alluvione dallo spazio, mappa narrativa sull''alluvione dell''Emilia-Romagna del maggio 2023, dalle immagini Maxar prima/dopo e dalla maschera del sedimento validata su Copernicus EMS fino all''esposizione degli edifici e agli effetti sui prezzi delle case per zona OMI. Esplorala →'
@@ -50,13 +77,28 @@
     it: Ott 2026
     es: Oct 2026
   body:
-    en: 'New working paper: the MESWI, an equitable and sustainable well-being index for every Italian municipality — 49 indicators across 12 domains, from statistical and administrative sources, for all 7,896
+    en: 'New working paper: the MESWI, an equitable and sustainable well-being index for every Italian municipality: 49 indicators across 12 domains, from statistical and administrative sources, for all 7,896
       municipalities. Read it →'
-    it: 'Nuovo working paper: il MESWI, indice di benessere equo e sostenibile per tutti i comuni italiani — 49 indicatori in 12 domini, da fonti statistiche e amministrative, per tutti i 7.896
+    it: 'Nuovo working paper: il MESWI, indice di benessere equo e sostenibile per tutti i comuni italiani: 49 indicatori in 12 domini, da fonti statistiche e amministrative, per tutti i 7.896
       comuni. Leggilo →'
-    es: 'Nuevo working paper: el MESWI, índice de bienestar equitativo y sostenible para todos los municipios italianos — 49 indicadores en 12 dominios, a partir de fuentes estadísticas y administrativas, para los 7.896
+    es: 'Nuevo working paper: el MESWI, índice de bienestar equitativo y sostenible para todos los municipios italianos: 49 indicadores en 12 dominios, a partir de fuentes estadísticas y administrativas, para los 7.896
       municipios. Léelo →'
   link: https://arxiv.org/abs/2608.26426
+- id: sage-rise-project-manager
+  date: 2026-09
+  date_label:
+    en: Sep 2026
+    it: Set 2026
+    es: Sep 2026
+  short:
+    en: 'Started as project manager of work package 5 of SAGE-Rise, University of Molise. The project →'
+    it: 'Inizio come project manager del WP5 di SAGE-Rise, Università del Molise. Il progetto →'
+    es: 'Inicio como project manager del WP5 de SAGE-Rise, Universidad de Molise. El proyecto →'
+  body:
+    en: 'Started as project manager of work package 5 of SAGE-Rise at the University of Molise: a territorial dashboard on access to essential services in ageing communities, with partners in Naples, Bari, Cagliari and Beta 80.'
+    it: 'Inizio come project manager del WP5 di SAGE-Rise all''Università del Molise: una dashboard territoriale sull''accesso ai servizi essenziali nelle comunità che invecchiano, con i partner di Napoli, Bari, Cagliari e Beta 80.'
+    es: 'Inicio como project manager del WP5 de SAGE-Rise en la Universidad de Molise: un panel territorial sobre el acceso a los servicios esenciales en comunidades que envejecen, con los socios de Nápoles, Bari, Cagliari y Beta 80.'
+  link: projects.html#proj-sage-rise
 - id: carburanti-dashboard
   date: 2026-09
   date_label:
@@ -76,11 +118,11 @@
     it: Giu 2026
     es: Jun 2026
   body:
-    en: 'The 2026 FIFA World Cup kicks off — new interactive prediction dashboard built with Instant Analytics: official draw, FIFA rankings and 10,000 Monte Carlo simulations, all running in the browser.
+    en: 'The 2026 FIFA World Cup kicks off. New interactive prediction dashboard built with Instant Analytics: official draw, FIFA rankings and 10,000 Monte Carlo simulations, all running in the browser.
       Explore it →'
-    it: 'Inizia il Mondiale 2026 — nuova dashboard interattiva di previsioni realizzata con Instant Analytics: sorteggio ufficiale, ranking FIFA e 10.000 simulazioni Monte Carlo, tutto nel browser. Esplorala
+    it: 'Inizia il Mondiale 2026. Nuova dashboard interattiva di previsioni realizzata con Instant Analytics: sorteggio ufficiale, ranking FIFA e 10.000 simulazioni Monte Carlo, tutto nel browser. Esplorala
       →'
-    es: 'Arranca el Mundial 2026 — nuevo panel interactivo de predicciones creado con Instant Analytics: sorteo oficial, ranking FIFA y 10.000 simulaciones Monte Carlo, todo en el navegador. Explóralo →'
+    es: 'Arranca el Mundial 2026. Nuevo panel interactivo de predicciones creado con Instant Analytics: sorteo oficial, ranking FIFA y 10.000 simulaciones Monte Carlo, todo en el navegador. Explóralo →'
   link:
     en: ../mondiale2026/en/
     it: ../mondiale2026/
@@ -92,11 +134,11 @@
     it: Apr 2026
     es: Abr 2026
   body:
-    en: Presented at the CSI/Istat seminar «Raccontare il territorio attraverso la statistica pubblica», University of Valle d'Aosta — paper on the determinants of financial sustainability of Lazio municipalities
+    en: Presented at the CSI/Istat seminar «Raccontare il territorio attraverso la statistica pubblica», University of Valle d'Aosta, with a paper on the determinants of financial sustainability of Lazio municipalities
       (with V. Borzetti).
-    it: Relatore al seminario CSI/Istat «Raccontare il territorio attraverso la statistica pubblica», Università della Valle d'Aosta — paper sui determinanti della sostenibilità finanziaria dei comuni del
+    it: Relatore al seminario CSI/Istat «Raccontare il territorio attraverso la statistica pubblica», Università della Valle d'Aosta, con un paper sui determinanti della sostenibilità finanziaria dei comuni del
       Lazio (con V. Borzetti).
-    es: Ponente en el seminario CSI/Istat «Raccontare il territorio attraverso la statistica pubblica», Universidad de Valle d'Aosta — trabajo sobre los determinantes de la sostenibilidad financiera de
+    es: Ponente en el seminario CSI/Istat «Raccontare il territorio attraverso la statistica pubblica», Universidad del Valle de Aosta, con un trabajo sobre los determinantes de la sostenibilidad financiera de
       los municipios del Lazio (con V. Borzetti).
   link: null
 - id: phd-economics-2026
@@ -139,9 +181,9 @@
     it: Lug 2025
     es: Jul 2025
   body:
-    en: Co-organiser and presenter at CARMA 2025 (Rome) — two papers in collaboration with Universitat Politècnica de València and University of Molise.
-    it: Co-organizzatore e relatore a CARMA 2025 (Roma) — due paper in collaborazione con Universitat Politècnica de València e Università del Molise.
-    es: Co-organizador y ponente en CARMA 2025 (Roma) — dos artículos en colaboración con Universitat Politècnica de València y Universidad de Molise.
+    en: Co-organiser and presenter at CARMA 2025 (Rome), with two papers in collaboration with Universitat Politècnica de València and University of Molise.
+    it: Co-organizzatore e relatore a CARMA 2025 (Roma), con due paper in collaborazione con Universitat Politècnica de València e Università del Molise.
+    es: Co-organizador y ponente en CARMA 2025 (Roma), con dos artículos en colaboración con Universitat Politècnica de València y Universidad de Molise.
   link: null
 - id: scientific-reports-food-insecurity-2025
   date: '2025'

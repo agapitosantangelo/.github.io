@@ -3,13 +3,13 @@ experience:
 - id: exp-sage-rise
   current: true
   period:
-    en: Sep 2026 — present
-    it: Set 2026 — in corso
-    es: Sep 2026 — actualidad
+    en: Sep 2026 — Present
+    it: Set 2026 — In corso
+    es: Sep 2026 — Actualidad
   role:
-    en: Post-doctoral Researcher
-    it: Ricercatore post-doc
-    es: Investigador posdoctoral
+    en: Project Manager, WP5
+    it: Project manager, WP5
+    es: Project manager, WP5
   org:
     en: University of Molise — SAGE-Rise project, WP5 Data-driven Technologies for Evidence-based Policies
     it: Università del Molise — progetto SAGE-Rise, WP5 Data-driven Technologies for Evidence-based Policies
@@ -37,13 +37,13 @@ experience:
     it: Mag 2025 — Lug 2026
     es: May 2025 — Jul 2026
   role:
-    en: Research Assistant
-    it: Assegnista di ricerca
-    es: Investigador asociado
+    en: Research Scholarship Holder (borsa di ricerca)
+    it: Borsista di ricerca
+    es: Becario de investigación (borsa di ricerca)
   org:
-    en: Regione Lazio — Regional Statistical System in Support of Regional Policies
-    it: Regione Lazio — Sistema Statistico Regionale a supporto delle politiche regionali
-    es: Regione Lazio — Sistema Estadístico Regional para apoyo a las políticas regionales
+    en: University of Molise, with Regione Lazio (Regional Territorial Public Accounts Unit)
+    it: Università del Molise, con la Regione Lazio (Nucleo regionale Conti Pubblici Territoriali)
+    es: Universidad de Molise, con la Región del Lacio (Unidad regional de Cuentas Públicas Territoriales)
   org_url: https://statistica.regione.lazio.it/statistica/it/home
   description:
     en: Evidence-based regional policy analysis through administrative, territorial and public-finance data; evaluation
@@ -64,7 +64,10 @@ experience:
     en: Sep 2024 — Present
     it: Set 2024 — In corso
     es: Sep 2024 — Actualidad
-  role: Data Analysis Strategist
+  role:
+    en: Founder and CFO (since Jul 2026); Data Analysis Strategist since Sep 2024
+    it: Fondatore e CFO (da lug 2026); Data Analysis Strategist da set 2024
+    es: Fundador y CFO (desde jul 2026); Data Analysis Strategist desde sep 2024
   org: Instant Analytics
   org_url: https://www.instantanalytics.it/it/
   badge:
@@ -72,10 +75,10 @@ experience:
     it: Spinoff universitario
     es: Spin-off universitario
   description:
-    en: Data-driven analytics on web-scraped, social-media and digital-trace data to monitor socioeconomic phenomena
+    en: Analysis of web-scraped, social-media and digital-trace data to monitor socioeconomic phenomena
       in real time. Text mining, readability measures and machine learning applied to public-sector communication,
       public services and territorial dynamics, with research outputs and policy reports for institutions and decision-makers.
-    it: Analisi data-driven su dati web, social media e tracce digitali per il monitoraggio in tempo reale di fenomeni
+    it: Analisi di dati web, social media e tracce digitali per il monitoraggio in tempo reale di fenomeni
       socioeconomici. Text mining, indici di leggibilità e machine learning applicati alla comunicazione del settore
       pubblico, ai servizi pubblici e alle dinamiche territoriali, con output di ricerca e report per istituzioni
       e decisori.
@@ -96,7 +99,7 @@ experience:
     es: Nov 2022 — Abr 2026
   role:
     en: PhD Researcher in Economics
-    it: Dottore di ricerca in Economia
+    it: Dottorando in Economia
     es: Investigador doctoral en Economía
   org:
     en: University of Molise — Department of Economics — XXXVIII Cycle
@@ -107,15 +110,15 @@ experience:
     it: https://www.unimol.it/
     es: https://www.unimol.it/
   description:
-    en: Doctoral research at the intersection of applied economics and digital methods. Empirical studies using
+    en: Doctoral research in applied economics with digital data. Empirical studies using
       Difference-in-Differences, panel data econometrics, web scraping, machine learning and NLP, with applications
-      to EU cohesion policy, public-sector digitalization, municipal communication and institutional quality. Visiting
+      to EU cohesion policy, public-sector digitalisation, municipal communication and institutional quality. Visiting
       scholar at Universitat Politècnica de València (Jan–Jul 2024).
-    it: Ricerca dottorale all'incrocio fra economia applicata e metodi digitali. Studi empirici basati su Difference-in-Differences,
+    it: Ricerca dottorale in economia applicata con dati digitali. Studi empirici basati su Difference-in-Differences,
       dati panel, web scraping, machine learning e NLP, applicati alla politica di coesione UE, alla digitalizzazione
       del settore pubblico, alla comunicazione comunale e alla qualità istituzionale. Visiting scholar presso la
       Universitat Politècnica de València (gen–lug 2024).
-    es: Investigación doctoral en la frontera entre economía aplicada y métodos digitales. Estudios empíricos con
+    es: Investigación doctoral en economía aplicada con datos digitales. Estudios empíricos con
       Difference-in-Differences, datos de panel, web scraping, machine learning y NLP, aplicados a la política de
       cohesión de la UE, la digitalización del sector público, la comunicación municipal y la calidad institucional.
       Visiting scholar en la Universitat Politècnica de València (ene–jul 2024).
@@ -133,9 +136,9 @@ experience:
     it: Mag 2024 — Mag 2025
     es: May 2024 — May 2025
   role:
-    en: Research Assistant — PRIN Project
-    it: Assegnista di ricerca — Progetto PRIN
-    es: Investigador asociado — Proyecto PRIN
+    en: Research Fellow (assegno di ricerca), PRIN 2022 project
+    it: Assegnista di ricerca, progetto PRIN 2022
+    es: Investigador contratado (assegno di ricerca), proyecto PRIN 2022
   org:
     en: University of Molise
     it: Università del Molise
@@ -160,9 +163,9 @@ experience:
     it: Ago 2023 — Mag 2024
     es: Ago 2023 — May 2024
   role:
-    en: Research Assistant — CIAT food insecurity project
-    it: Assegnista di ricerca — Progetto CIAT sull'insicurezza alimentare
-    es: Investigador asociado — Proyecto CIAT sobre inseguridad alimentaria
+    en: Research Scholarship Holder (borsa di ricerca), CIAT food insecurity project
+    it: Borsista di ricerca, progetto CIAT sull'insicurezza alimentare
+    es: Becario de investigación (borsa di ricerca), proyecto CIAT sobre inseguridad alimentaria
   org:
     en: University of Molise
     it: Università del Molise
@@ -175,7 +178,7 @@ experience:
     it: Analisi data-driven dei trend e dei determinanti dell'insicurezza alimentare per l'International Center
       for Tropical Agriculture, combinando text mining di fonti testuali e indicatori strutturati a supporto delle
       politiche di sviluppo evidence-based.
-    es: Análisis data-driven de tendencias y determinantes de la inseguridad alimentaria para el International Center
+    es: Análisis de tendencias y determinantes de la inseguridad alimentaria para el International Center
       for Tropical Agriculture, combinando text mining de fuentes textuales con indicadores estructurados como apoyo
       a políticas de desarrollo basadas en evidencia.
   keywords:
@@ -209,6 +212,16 @@ experience:
     it: Politica di coesione UE · Valutazione di impatto · Programmi R&I
     es: Política de cohesión UE · Evaluación de impacto · Programas I+I
   cross_ref: null
+visiting:
+- period:
+    en: Jan — Jul 2024
+    it: Gen — Lug 2024
+    es: Ene — Jul 2024
+  institution: Universitat Politècnica de València
+  notes:
+    en: Visiting PhD student (Doctor Europaeus mobility)
+    it: Dottorando in visita (mobilità Doctor Europaeus)
+    es: Doctorando visitante (movilidad Doctor Europaeus)
 education:
 - period: 2022 — 2026
   title:

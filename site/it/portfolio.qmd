@@ -1,6 +1,6 @@
 ---
 title: "Portfolio"
-description: "Mappe interattive e dashboard costruite sui dati della mia ricerca: luci notturne dei comuni italiani, Mondiale 2026, prezzi dei carburanti, alluvione in Emilia-Romagna."
+description: "Mappe interattive e dashboard costruite sui dati della mia ricerca: l'Italia a strati, luci notturne, clima, accesso ai servizi, alluvione in Emilia-Romagna, carburanti e Mondiale 2026."
 ---
 
 {{< include ../_generated/it/portfolio.html >}}

@@ -1,6 +1,6 @@
 ---
 title: "Proyectos"
-description: "Proyectos de investigación financiados: cohesión europea y servicios digitales, sanidad pospandemia, inseguridad alimentaria y estadística regional."
+description: "Proyectos de investigación financiados: envejecimiento activo (SAGE-Rise), finanzas municipales del Lacio, accesibilidad de infraestructuras, salud pospandemia e inseguridad alimentaria."
 ---
 
 {{< include ../_generated/es/projects.html >}}

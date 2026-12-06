@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Funded research projects: EU cohesion and digital services, post-pandemic health, food insecurity and regional statistics."
+description: "Funded research projects: active ageing (SAGE-Rise), municipal finance in Lazio, infrastructure accessibility, post-pandemic health and food insecurity."
 ---
 
 {{< include ../_generated/en/projects.html >}}

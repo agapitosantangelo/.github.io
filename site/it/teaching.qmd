@@ -1,6 +1,6 @@
 ---
 title: "Didattica"
-description: "Didattica universitaria e formazione mirata: economia, econometria e data analysis — Università del Molise e corsi professionali."
+description: "Didattica universitaria e formazione mirata in economia, econometria e analisi dei dati all'Università del Molise e in corsi professionali."
 ---
 
 {{< include ../_generated/it/teaching.html >}}

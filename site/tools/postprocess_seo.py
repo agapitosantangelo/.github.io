@@ -15,6 +15,7 @@ SITE = os.path.join(ROOT, "_site")
 BASE = "https://agapitosantangelo.github.io"
 LANGS = ["it", "en", "es"]
 X_DEFAULT = "en"
+OG_LOCALE = {"it": "it_IT", "en": "en_GB", "es": "es_ES"}
 
 
 def pretty(lang, page):
@@ -27,6 +28,11 @@ def head_tags(lang, page):
     for l in LANGS:
         tags.append(f'<link rel="alternate" hreflang="{l}" href="{pretty(l, page)}">')
     tags.append(f'<link rel="alternate" hreflang="x-default" href="{pretty(X_DEFAULT, page)}">')
+    # anteprime social: indirizzo, tipo e lingua (Quarto mette solo titolo, testo e immagine)
+    tags.append(f'<meta property="og:url" content="{pretty(lang, page)}">')
+    tags.append(f'<meta property="og:type" content="{"profile" if page == "index.html" else "website"}">')
+    tags.append(f'<meta property="og:locale" content="{OG_LOCALE[lang]}">')
+    tags += [f'<meta property="og:locale:alternate" content="{OG_LOCALE[l]}">' for l in LANGS if l != lang]
     return "\n".join(tags) + "\n"
 
 
@@ -43,6 +49,10 @@ def main():
                 html = f.read()
             if is_redirect_stub(html) or "rel=\"canonical\"" in html:
                 continue
+            if page == "index.html":
+                # nelle anteprime della home deve comparire il nome
+                html = re.sub(r'(<meta property="og:title" content=")(?!Agapito)',
+                              r"\1Agapito E. Santangelo · ", html, count=1)
             html = html.replace("</head>", head_tags(lang, page) + "</head>", 1)
             with open(path, "w") as f:
                 f.write(html)
@@ -53,14 +63,13 @@ def main():
     if os.path.exists(sm_path):
         with open(sm_path) as f:
             sm = f.read()
-        # Quarto emette già le home di lingua in forma /xx/ pulita: qui si
-        # tolgono solo redirect di root, 404 e stub alias (idempotente)
+        # via la root di redirect, la 404 e gli stub alias (idempotente);
+        # le home di lingua restano, in forma /xx/ come i canonical
         drop = re.compile(
-            r"\s*<url>\s*<loc>[^<]*(?:github\.io/|/index\.html|/404\.html|/conferences\.html|/jmp\.html)</loc>.*?</url>",
+            r"\s*<url>\s*<loc>[^<]*(?:github\.io/(?:index\.html)?|/404\.html|/conferences\.html|/jmp\.html|/contact\.html)</loc>.*?</url>",
             re.S)
         sm, dropped = drop.subn("", sm)
-        # ripulisce eventuali voci compatte residue di versioni precedenti dello script
-        sm = re.sub(r"<url><loc>[^<]*/(?:it|en|es)/</loc></url>", "", sm)
+        sm = re.sub(r"(<loc>[^<]*/(?:it|en|es)/)index\.html(</loc>)", r"\1\2", sm)
         with open(sm_path, "w") as f:
             f.write(sm)
         print(f"[postprocess_seo] sitemap: {dropped} voci rimosse")

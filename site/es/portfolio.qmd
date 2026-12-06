@@ -1,6 +1,6 @@
 ---
 title: "Portafolio"
-description: "Mapas interactivos y paneles construidos sobre los datos de mi investigación: luces nocturnas de los municipios italianos, Mundial 2026, precios de los combustibles, inundación de Emilia-Romaña."
+description: "Mapas interactivos y paneles construidos sobre los datos de mi investigación: Italia por capas, luces nocturnas, clima, acceso a servicios, la inundación de Emilia-Romaña, combustibles y el Mundial 2026."
 ---
 
 {{< include ../_generated/es/portfolio.html >}}

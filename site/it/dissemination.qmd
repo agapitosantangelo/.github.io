@@ -1,6 +1,6 @@
 ---
 title: "Divulgazione"
-description: "Divulgazione: dashboard interattive, articoli e contributi pubblici — dal Mondiale 2026 con Instant Analytics alla statistica per i territori."
+description: "Divulgazione: dashboard interattive, articoli, rapporti e interventi pubblici, fra cui la dashboard del Mondiale 2026 realizzata con Instant Analytics."
 ---
 
 {{< include ../_generated/it/dissemination.html >}}

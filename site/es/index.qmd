@@ -8,7 +8,6 @@ toc: false
 
 {{< include ../_generated/es/hero.html >}}
 
-{{< include ../_generated/es/updates.html >}}
 
 ## Investigación destacada
 
@@ -22,32 +21,26 @@ toc: false
 :::
 
 ::: {.featured-card}
-<span class="area">Bienestar territorial · Índices compuestos</span>
-<span class="titolo">[The Italian Municipality Equitable and Sustainable Well-being Index (MESWI)](research.html#pub-meswi-municipal-wellbeing)</span>
-<span class="sintesi">Un índice de bienestar equitativo y sostenible para los 7.896 municipios italianos: 49 indicadores en 12 dominios, a partir de fuentes estadísticas y administrativas.</span>
-<span class="stato published">Preprint · arXiv</span>
+<span class="area">Policy evaluation · Datos satelitales</span>
+<span class="titolo">[Place-Based Policy from Space: Evidence from Italy's Inner Areas](research.html#pub-place-based-policy-from-space-inner-areas)</span>
+<span class="sintesi">Las luces nocturnas muestran que los fondos de la Estrategia nacional para las áreas internas extendieron el área iluminada de 941 municipios, sin intensificar los centros existentes.</span>
+<span class="stato ongoing">Preprint · arXiv</span>
 :::
 
 ::: {.featured-card}
-<span class="area">Instituciones · Gobernanza</span>
-<span class="titolo">[Administrative Capture from Within](research.html)</span>
-<span class="sintesi">¿Qué hace la captura administrativa a las instituciones — y se puede prever? Presentado en AISRe 2026.</span>
-<span class="stato ongoing">En curso</span>
+<span class="area">Bienestar territorial · Índices compuestos</span>
+<span class="titolo">[The Italian Municipality Equitable and Sustainable Well-being Index (MESWI)](research.html#pub-meswi-municipal-wellbeing)</span>
+<span class="sintesi">Un índice de bienestar equitativo y sostenible para los 7.896 municipios italianos: 49 indicadores en 12 dominios, a partir de fuentes estadísticas y administrativas.</span>
+<span class="stato ongoing">Preprint · arXiv</span>
 :::
 
 ::: {.featured-card}
 <span class="area">Infraestructuras · Transporte</span>
-<span class="titolo">[Competition Without Punctuality Gains](research.html)</span>
-<span class="sintesi">La competencia en la alta velocidad italiana no mejoró la puntualidad: evidencia causal.</span>
+<span class="titolo">[Competition Without Punctuality Gains](research.html#pub-competition-punctuality-high-speed-rail)</span>
+<span class="sintesi">Evidencia de event study: la entrada de un competidor en la alta velocidad italiana no mejoró la puntualidad del operador histórico.</span>
 <span class="stato review">En revisión</span>
 :::
 
-::: {.featured-card}
-<span class="area">Sanidad · Economía pública</span>
-<span class="titolo">[Fiscal Constraints and Health Inequality Research](research.html)</span>
-<span class="sintesi">¿Los límites fiscales orientan la investigación sobre desigualdad sanitaria? Una perspectiva bibliométrica.</span>
-<span class="stato published">Working paper</span>
 :::
 
-:::
-
+{{< include ../_generated/es/portfolio-home.html >}}

@@ -63,19 +63,19 @@
       es: Prof. Giuliano Resce — Universidad de Molise (líder del WP5); entre los socios INRCA, CNR, Beta 80, Municipia
         y las universidades de Nápoles, Calabria, Cagliari y Bari
     role:
-      en: Post-doctoral researcher, WP5
-      it: Ricercatore post-doc, WP5
-      es: Investigador posdoctoral, WP5
+      en: Project manager, WP5 (since September 2026)
+      it: Project manager, WP5 (da settembre 2026)
+      es: Project manager, WP5 (desde septiembre de 2026)
     methods:
       en: Web scraping · NLP and topic modelling · Composite indicators · Machine learning · Territorial dashboards
       it: Web scraping · NLP e topic modelling · Indicatori compositi · Machine learning · Dashboard territoriali
       es: Web scraping · NLP y topic modelling · Indicadores compuestos · Aprendizaje automático · Paneles territoriales
 - id: proj-lazio-cpt
-  status: ongoing
+  status: published
   status_label:
-    en: Ongoing · 2025–2026
-    it: In corso · 2025–2026
-    es: En curso · 2025–2026
+    en: Concluded · 2025–2026
+    it: Concluso · 2025–2026
+    es: Concluido · 2025–2026
   title:
     en: Economic Sustainability of Lazio Municipalities — Territorial Public Accounts (CPT)
     it: Sostenibilità Economica dei Comuni Laziali — Conti Pubblici Territoriali
@@ -233,9 +233,9 @@
       it: Ottobre 2023 — Ottobre 2025
       es: Octubre 2023 — Octubre 2025
     pi:
-      en: Prof. Raffaele Lagravinese — University of Bari Aldo Moro
-      it: Prof. Raffaele Lagravinese — Università degli Studi di Bari Aldo Moro
-      es: Prof. Raffaele Lagravinese — Universidad de Bari Aldo Moro
+      en: Prof. Raffaele Lagravinese, University of Bari Aldo Moro (PI); Prof. Giuliano Resce, University of Molise (unit PI)
+      it: Prof. Raffaele Lagravinese, Università degli Studi di Bari Aldo Moro (PI); Prof. Giuliano Resce, Università del Molise (responsabile di unità)
+      es: Prof. Raffaele Lagravinese, Universidad de Bari Aldo Moro (IP); Prof. Giuliano Resce, Universidad de Molise (responsable de unidad)
     role:
       en: Contributor on scientific activities
       it: Collaboratore alle attività scientifiche

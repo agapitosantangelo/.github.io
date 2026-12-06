@@ -1,6 +1,6 @@
 ---
 title: "Portfolio"
-description: "Interactive maps and dashboards built on my research data: night lights of Italian municipalities, the 2026 World Cup, fuel prices, the Emilia-Romagna flood."
+description: "Interactive maps and dashboards built on my research data: Italy in layers, night lights, climate, access to services, the Emilia-Romagna flood, fuel prices and the 2026 World Cup."
 ---
 
 {{< include ../_generated/en/portfolio.html >}}

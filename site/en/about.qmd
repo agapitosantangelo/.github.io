@@ -1,6 +1,6 @@
 ---
 title: "About"
-description: "About: professional and academic path — PhD in Economics (Doctor Europaeus), research fellowships and a visiting period in València."
+description: "About: PhD in Economics (Doctor Europaeus), project management on SAGE-Rise at the University of Molise, research fellowships and a visiting period in València."
 ---
 
 {{< include ../_generated/en/about.html >}}

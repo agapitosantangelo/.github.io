@@ -96,7 +96,7 @@
       con control temporal, series por municipio, crecimiento y declive por clase de área interna (SNAI) y los resultados
       principales de mi trabajo en curso sobre luz nocturna y desigualdad.
   stack: MapLibre GL · NASA Black Marble VNP46A4 · ISTAT · SNAI · Python
-  image: assets/portfolio/nightlights.png
+  image: assets/portfolio/nightlights.jpg
   links:
   - label:
       en: Open the observatory
@@ -131,7 +131,7 @@
       institutos de secundaria y estaciones de tren alcanza en coche, con las rutas y los recuentos; el mapa base
       muestra los minutos al servicio más cercano para los 7.896 municipios, con las clases SNAI de áreas interiores.
   stack: MapLibre GL · OSRM · OpenStreetMap · Ministero della Salute · MIM · RFI · Python
-  image: assets/portfolio/reach.png
+  image: assets/portfolio/reach.jpg
   links:
   - label:
       en: Open the observatory
@@ -161,7 +161,7 @@
       reanálisis ERA5-Land, mostrados como anomalías respecto a 1961–1990, con control temporal, series por municipio
       con tendencia y calentamiento por franja altitudinal y región.
   stack: MapLibre GL · ERA5-Land (Copernicus C3S) · Google Earth Engine · ISTAT · Python
-  image: assets/portfolio/climate.png
+  image: assets/portfolio/climate.jpg
   links:
   - label:
       en: Open the observatory
@@ -191,7 +191,7 @@
       Monte Carlo del torneo, favoritos, cara a cara, recorrido de cada selección y cuadro simulado, todo en el
       navegador (en inglés e italiano).
   stack: HTML/JS · Monte Carlo simulation · FIFA data
-  image: assets/portfolio/mondiale2026.png
+  image: assets/portfolio/mondiale2026.jpg
   links:
   - label:
       en: Open the dashboard
@@ -222,7 +222,7 @@
       de más de 20.000 gasolineras, con clasificación y mapa de las 110 provincias, diferencia entre autoservicio
       y servicio asistido, comparación entre marcas y distribución de precios (en italiano).
   stack: HTML/JS · MIMIT Osservaprezzi open data · automated daily pipeline
-  image: assets/portfolio/carburanti.png
+  image: assets/portfolio/carburanti.jpg
   links:
   - label:
       en: Open the dashboard
