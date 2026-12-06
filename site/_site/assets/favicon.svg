@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Event study">
-  <rect width="64" height="64" rx="12" fill="#fbfaf6"/>
-  <!-- solo il motivo event-study: a 16px le lettere sarebbero illeggibili -->
-  <line x1="6" y1="44" x2="58" y2="44" stroke="#d6d3cc" stroke-width="2"/>
-  <line x1="32" y1="14" x2="32" y2="56" stroke="#c14b3f" stroke-width="2.4" stroke-dasharray="4.5 3.6"/>
-  <g fill="#e87d72"><circle cx="14" cy="44" r="5.2"/><circle cx="24" cy="44" r="5.2"/></g>
-  <g fill="#1a3a6e"><circle cx="42" cy="28" r="5.2"/><circle cx="53" cy="23" r="5.2"/></g>
-</svg>
