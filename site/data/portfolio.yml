@@ -39,6 +39,42 @@
     url: https://agapitosantangelo.github.io/tour-campobasso/locandina-it.pdf
   - label: GitHub
     url: https://github.com/agapitosantangelo/tour-campobasso
+- id: layers
+  status: published
+  status_label:
+    en: Live · 2026
+    it: Online · 2026
+    es: En línea · 2026
+  title:
+    en: Italy in Layers — one column per km²
+    it: Italia a strati — una colonna per ogni km²
+    es: Italia por capas — una columna por cada km²
+  summary:
+    en: Italy as 303,000 3D columns, one per km² of the 2021 census grid, in seven layers (shape, people, mapped
+      places, buildings, night light, air and the land where nobody lives). A slider shows how concentrated each
+      one is — half of the residents live on 1.9% of the land — and any of the 7,904 municipalities can be
+      searched for its official figures.
+    it: L'Italia come 303.000 colonne in 3D, una per km² della griglia del censimento 2021, in sette strati (forma,
+      persone, luoghi mappati, edifici, luce notturna, aria e il territorio dove non vive nessuno). Un cursore mostra
+      quanto ciascuno è concentrato — metà dei residenti vive sull'1,9% del territorio — e ognuno dei 7.904 comuni
+      si può cercare per i suoi dati ufficiali.
+    es: Italia como 303.000 columnas en 3D, una por km² de la cuadrícula del censo 2021, en siete capas (forma,
+      personas, lugares mapeados, edificios, luz nocturna, aire y el territorio donde no vive nadie). Un control
+      muestra cuán concentrada está cada una — la mitad de los residentes vive en el 1,9% del territorio — y cada
+      uno de los 7.904 municipios se puede buscar con sus datos oficiales.
+  stack: WebGL2 · Eurostat census grid 2021 · Copernicus · GHSL · NASA Black Marble · Overture Maps · ISTAT · Python
+  image: assets/portfolio/layers.jpg
+  links:
+  - label:
+      en: Open the map
+      it: Apri la mappa
+      es: Abrir el mapa
+    url:
+      en: https://agapitosantangelo.github.io/layers/?lang=en
+      it: https://agapitosantangelo.github.io/layers/?lang=it
+      es: https://agapitosantangelo.github.io/layers/?lang=es
+  - label: GitHub
+    url: https://github.com/agapitosantangelo/layers
 - id: nightlights
   status: published
   status_label:
