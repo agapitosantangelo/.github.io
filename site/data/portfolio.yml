@@ -9,9 +9,9 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: Campobasso on foot — a GPS walking tour of the old town
-    it: Campobasso a piedi — tour del centro storico con GPS
-    es: Campobasso a pie — ruta por el casco antiguo con GPS
+    en: 'Campobasso on foot: a GPS walking tour of the old town'
+    it: 'Campobasso a piedi: tour del centro storico con GPS'
+    es: 'Campobasso a pie: ruta por el casco antiguo con GPS'
   summary:
     en: A 14-stop, 1.7 km walking tour for international students, from the 19th-century centre up to Monforte
       Castle. A compass arrow and GPS guide you along the route from one stop to the next (your position never
@@ -46,9 +46,9 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: Italy in Layers — one column per km²
-    it: Italia a strati — una colonna per ogni km²
-    es: Italia por capas — una columna por cada km²
+    en: 'Italy in Layers: one column per km²'
+    it: 'Italia a strati: una colonna per ogni km²'
+    es: 'Italia por capas: una columna por cada km²'
   summary:
     en: Italy drawn as 303,000 3D columns, one per km² of the 2021 census grid, in seven layers (shape, people,
       mapped places, buildings, night light, air and the land where nobody lives). A slider shows how concentrated
@@ -82,9 +82,9 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: Night Lights Observatory — Italian municipalities, 2012–2024
-    it: Osservatorio luci notturne — comuni italiani, 2012–2024
-    es: Observatorio de luces nocturnas — municipios italianos, 2012–2024
+    en: 'Night Lights Observatory: Italian municipalities, 2012–2024'
+    it: 'Osservatorio luci notturne: comuni italiani, 2012–2024'
+    es: 'Observatorio de luces nocturnas: municipios italianos, 2012–2024'
   summary:
     en: Interactive map of night-time light radiance for all 7,903 Italian municipalities from NASA Black Marble,
       with a year slider, municipal time series, growth and decline by inner-area (SNAI) class, and the key results
@@ -117,9 +117,9 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: Reach Observatory — essential services by car, Italian municipalities
-    it: Osservatorio raggiungibilità — servizi essenziali in auto, comuni italiani
-    es: Observatorio de accesibilidad — servicios esenciales en coche, municipios italianos
+    en: 'Reach Observatory: essential services by car, Italian municipalities'
+    it: 'Osservatorio raggiungibilità: servizi essenziali in auto, comuni italiani'
+    es: 'Observatorio de accesibilidad: servicios esenciales en coche, municipios italianos'
   summary:
     en: Pick a municipality and drag a travel-time threshold, chronotrains-style, to see which hospitals (DEA I/II),
       upper-secondary schools and railway stations it reaches by car, with the road routes and counts; the idle map
@@ -147,9 +147,9 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: Climate Observatory — Italian municipalities, 1951–2025
-    it: Osservatorio clima — comuni italiani, 1951–2025
-    es: Observatorio del clima — municipios italianos, 1951–2025
+    en: 'Climate Observatory: Italian municipalities, 1951–2025'
+    it: 'Osservatorio clima: comuni italiani, 1951–2025'
+    es: 'Observatorio del clima: municipios italianos, 1951–2025'
   summary:
     en: Seventy-five years of temperature, precipitation and snowfall for all 7,903 Italian municipalities from the
       ERA5-Land reanalysis, shown as anomalies against 1961–1990, with a year slider, municipal series with trend,
@@ -177,9 +177,9 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: World Cup 2026 — who wins? Predictions from real data
-    it: Mondiale 2026 — chi vince? Previsioni con dati reali
-    es: Mundial 2026 — ¿quién gana? Predicciones con datos reales
+    en: 'World Cup 2026: who wins? Predictions from real data'
+    it: 'Mondiale 2026: chi vince? Previsioni con dati reali'
+    es: 'Mundial 2026: ¿quién gana? Predicciones con datos reales'
   summary:
     en: With Instant Analytics. Interactive dashboard combining the official draw and FIFA rankings with 10,000
       Monte Carlo tournament simulations, favourites, head-to-head comparisons, team paths and a simulated bracket,
@@ -208,9 +208,9 @@
     it: Online · aggiornata ogni giorno
     es: En línea · actualizado a diario
   title:
-    en: Fuel prices — the ranking of Italian provinces
-    it: Carburanti — la classifica delle province
-    es: Combustibles — la clasificación de las provincias
+    en: 'Fuel prices: the ranking of Italian provinces'
+    it: 'Carburanti: la classifica delle province'
+    es: 'Combustibles: la clasificación de las provincias'
   summary:
     en: With Instant Analytics. A dashboard that rebuilds itself every morning from the Ministry's Osservaprezzi
       data on more than 20,000 stations, with a ranking and map of all 110 provinces, the self-service vs full-service
@@ -236,11 +236,11 @@
     it: Online · 2026
     es: En línea · 2026
   title:
-    en: Reading a flood from space — Emilia-Romagna, May 2023
-    it: Leggere un'alluvione dallo spazio — Emilia-Romagna, maggio 2023
-    es: Leer una inundación desde el espacio — Emilia-Romaña, mayo de 2023
+    en: 'Reading a flood from space: Emilia-Romagna, May 2023'
+    it: 'Leggere un''alluvione dallo spazio: Emilia-Romagna, maggio 2023'
+    es: 'Leer una inundación desde el espacio: Emilia-Romaña, mayo de 2023'
   summary:
-    en: 'A story map from the satellite pixel to the economic ledger: Maxar before/after imagery, a calibrated sediment
+    en: 'A story map from satellite pixels to economic data: Maxar before/after imagery, a calibrated sediment
       mask validated against the Copernicus EMS footprint, landslide candidates in the hills, exposure of buildings
       and services, the null result on annual income and population, and the transitory discount on house prices
       by OMI zone.'

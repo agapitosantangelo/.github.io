@@ -25,9 +25,9 @@
       it: Report
       es: Informe
     title:
-      en: PON Research and Innovation 2014–2020 — Final Evaluation Report, Action I.2 “Attracting and International Mobility of Researchers”.
-      it: PON Ricerca e Innovazione 2014–2020 — Rapporto finale di valutazione, Azione I.2 «Attrazione e mobilità internazionale dei ricercatori».
-      es: PON Investigación e Innovación 2014–2020 — Informe Final de Evaluación, Acción I.2 «Atracción y Movilidad Internacional de Investigadores».
+      en: 'PON Research and Innovation 2014–2020: Final Evaluation Report, Action I.2 “Attracting and International Mobility of Researchers”.'
+      it: 'PON Ricerca e Innovazione 2014–2020: Rapporto finale di valutazione, Azione I.2 «Attrazione e mobilità internazionale dei ricercatori».'
+      es: 'PON Investigación e Innovación 2014–2020: Informe Final de Evaluación, Acción I.2 «Atracción y Movilidad Internacional de Investigadores».'
     venue:
       en: Italian Ministry of University and Research. Contributing analyst, with the Eutalia evaluation team.  PDF →
       it: Ministero dell'Università e della Ricerca. Contributo di analisi nel team di valutazione di Eutalia.  PDF →
@@ -71,9 +71,9 @@
   items:
   - tag: Dashboard
     title:
-      it: Benzina, la classifica delle province — prezzi aggiornati ogni mattina.
-      en: Petrol prices, the province ranking — updated every morning.
-      es: Gasolina, la clasificación de las provincias — precios actualizados cada mañana.
+      it: 'Benzina, la classifica delle province: prezzi aggiornati ogni mattina.'
+      en: 'Petrol prices, the province ranking: updated every morning.'
+      es: 'Gasolina, la clasificación de las provincias: precios actualizados cada mañana.'
     venue:
       it: 'Con Instant Analytics (set 2026). Dashboard che si ricostruisce da sola ogni mattina sui dati MIMIT Osservaprezzi: classifica e mappa delle 110 province, divario fra self e servito, confronto
         fra bandiere e distribuzione dei prezzi, su oltre 20.000 impianti.'
@@ -94,9 +94,9 @@
       url: https://agapitosantangelo.github.io/carburanti/
   - tag: Dashboard
     title:
-      en: World Cup 2026 — who wins? Predictions from real data.
-      it: Mondiale 2026 — chi vince? Previsioni con dati reali.
-      es: Mundial 2026 — ¿quién gana? Predicciones con datos reales.
+      en: 'World Cup 2026: who wins? Predictions from real data.'
+      it: 'Mondiale 2026: chi vince? Previsioni con dati reali.'
+      es: 'Mundial 2026: ¿quién gana? Predicciones con datos reales.'
     venue:
       en: 'With Instant Analytics (Jun 2026). Interactive dashboard combining the official draw and FIFA rankings with 10,000 Monte Carlo tournament simulations: favourites, head-to-head comparisons, team
         paths and a simulated bracket, all running in the browser (English and Italian).'
@@ -126,11 +126,11 @@
       it: Economia Digitale e Metodi Digitali
       es: Economía Digital y Métodos Digitales
     venue:
-      en: Sviluppo Italia Molise — Targeted Training Programme (Feb 2025). Lectures introducing professionals to the economics of digital platforms and to practical applications of web scraping and text
+      en: Sviluppo Italia Molise, Targeted Training Programme (Feb 2025). Lectures introducing professionals to the economics of digital platforms and to practical applications of web scraping and text
         mining for policy and business analysis.
-      it: Sviluppo Italia Molise — Formazione mirata (feb 2025). Lezioni introduttive per professionisti su economia delle piattaforme digitali e applicazioni pratiche di web scraping e text mining per
+      it: Sviluppo Italia Molise, Formazione mirata (feb 2025). Lezioni introduttive per professionisti su economia delle piattaforme digitali e applicazioni pratiche di web scraping e text mining per
         l'analisi di policy e business.
-      es: Sviluppo Italia Molise — Formación específica (feb 2025). Clases introductorias para profesionales sobre la economía de las plataformas digitales y aplicaciones prácticas de web scraping y text
+      es: Sviluppo Italia Molise, Formación específica (feb 2025). Clases introductorias para profesionales sobre la economía de las plataformas digitales y aplicaciones prácticas de web scraping y text
         mining para el análisis de políticas y negocios.
   - tag:
       en: Service

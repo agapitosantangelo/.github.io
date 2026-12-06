@@ -35,7 +35,7 @@ T = {  # etichette d'interfaccia
         "meta_labels": {"funder": "Finanziatore", "period": "Periodo", "pi": "Responsabile",
                         "role": "Ruolo", "methods": "Metodi"},
         "footer_title": "Contatti",
-        "portfolio_lead": "Mappe interattive e dashboard costruite sui dati della mia ricerca: prodotti, non paper, che mostrano gli strumenti che uso.",
+        "portfolio_lead": "Mappe interattive e dashboard costruite sui dati della mia ricerca, per vedere come li uso.",
         "doi_label": "DOI",
         "tag_peer": "Rivista", "tag_wp": "Working paper", "tag_conf": "Conferenza",
         "footer_org": "Università del Molise, Dipartimento di Economia",
@@ -56,7 +56,7 @@ T = {  # etichette d'interfaccia
         "meta_labels": {"funder": "Funder", "period": "Period", "pi": "Principal investigator",
                         "role": "Role", "methods": "Methods"},
         "footer_title": "Contact",
-        "portfolio_lead": "Interactive maps and dashboards built on my research data: products, not papers, that show the tools I work with.",
+        "portfolio_lead": "Interactive maps and dashboards built on my research data. They show how I work with it.",
         "doi_label": "DOI",
         "tag_peer": "Peer-reviewed", "tag_wp": "Working paper", "tag_conf": "Conference",
         "footer_org": "University of Molise, Department of Economics",
@@ -80,7 +80,7 @@ T = {  # etichette d'interfaccia
         "meta_labels": {"funder": "Financiador", "period": "Periodo", "pi": "Investigador principal",
                         "role": "Rol", "methods": "Métodos"},
         "footer_title": "Contacto",
-        "portfolio_lead": "Mapas interactivos y paneles construidos sobre los datos de mi investigación: productos, no artículos, que muestran las herramientas que utilizo.",
+        "portfolio_lead": "Mapas interactivos y paneles construidos sobre los datos de mi investigación, para ver cómo los uso.",
         "doi_label": "DOI",
         "tag_peer": "Revista", "tag_wp": "Working paper", "tag_conf": "Congreso",
         "footer_org": "Universidad de Molise, Departamento de Economía",
@@ -390,7 +390,7 @@ def gen_portfolio_home(lang, t):
     for p in [p for p in load("portfolio") if not p.get("hidden")][:PORTFOLIO_HOME]:
         url = L(p["links"][0]["url"], lang)
         # div attorno al link: da solo Pandoc lo chiuderebbe in un <p> e la griglia salterebbe
-        titolo = L(p["title"], lang).split(" — ")[0]
+        titolo = L(p["title"], lang).split(": ")[0]
         h.append(f'<div class="strip-card"><a href="{url}">'
                  f'<img src="../{p["image"]}" alt="" loading="lazy" width="880" height="550">'
                  f'<span class="strip-title">{esc(titolo)}</span></a></div>')

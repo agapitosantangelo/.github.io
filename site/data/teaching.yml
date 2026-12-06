@@ -6,13 +6,13 @@ university:
   - id: microeconomics
     current: true
     period:
-      en: "Dec 2023 — Present"
-      it: "Dic 2023 — In corso"
-      es: "Dic 2023 — Actualidad"
+      en: "Dec 2023 – Present"
+      it: "Dic 2023 – In corso"
+      es: "Dic 2023 – Actualidad"
     role:
-      en: "Cultore della Materia — Microeconomics"
-      it: "Cultore della Materia — Microeconomia"
-      es: "Cultore della Materia — Microeconomía"
+      en: "Cultore della Materia, Microeconomics"
+      it: "Cultore della Materia, Microeconomia"
+      es: "Cultore della Materia, Microeconomía"
     org:
       en: "University of Molise · Department of Economics\nCourse held by Prof. Giuliano Resce"
       it: "Università del Molise · Dipartimento di Economia\nCorso tenuto dal Prof. Giuliano Resce"
@@ -29,13 +29,13 @@ university:
   - id: public-economics
     current: true
     period:
-      en: "Sep 2025 — Present"
-      it: "Set 2025 — In corso"
-      es: "Sep 2025 — Actualidad"
+      en: "Sep 2025 – Present"
+      it: "Set 2025 – In corso"
+      es: "Sep 2025 – Actualidad"
     role:
-      en: "Cultore della Materia — Public Economics"
-      it: "Cultore della Materia — Public Economics"
-      es: "Cultore della Materia — Public Economics"
+      en: "Cultore della Materia, Public Economics"
+      it: "Cultore della Materia, Public Economics"
+      es: "Cultore della Materia, Public Economics"
     org:
       en: "University of Molise · Master's Degree in Public and Health Economics\nCourse held by Prof. Nicola Caravaggio"
       it: "Università del Molise · Laurea Magistrale in Public and Health Economics\nCorso tenuto dal Prof. Nicola Caravaggio"
@@ -52,13 +52,13 @@ university:
   - id: applied-health-economics
     current: true
     period:
-      en: "Sep 2025 — Present"
-      it: "Set 2025 — In corso"
-      es: "Sep 2025 — Actualidad"
+      en: "Sep 2025 – Present"
+      it: "Set 2025 – In corso"
+      es: "Sep 2025 – Actualidad"
     role:
-      en: "Cultore della Materia — Applied Health Economics"
-      it: "Cultore della Materia — Applied Health Economics"
-      es: "Cultore della Materia — Applied Health Economics"
+      en: "Cultore della Materia, Applied Health Economics"
+      it: "Cultore della Materia, Applied Health Economics"
+      es: "Cultore della Materia, Applied Health Economics"
     org:
       en: "University of Molise · Master's Degree in Public and Health Economics\nCourse held by Prof. Giuliano Resce"
       it: "Università del Molise · Laurea Magistrale in Public and Health Economics\nCorso tenuto dal Prof. Giuliano Resce"
@@ -75,13 +75,13 @@ university:
   - id: teaching-assistant
     current: true
     period:
-      en: "2022 — Present"
-      it: "2022 — In corso"
-      es: "2022 — Actualidad"
+      en: "2022 – Present"
+      it: "2022 – In corso"
+      es: "2022 – Actualidad"
     role:
-      en: "Teaching Assistant — Department of Economics"
-      it: "Assistente alla didattica — Dipartimento di Economia"
-      es: "Asistente de docencia — Departamento de Economía"
+      en: "Teaching Assistant, Department of Economics"
+      it: "Assistente alla didattica, Dipartimento di Economia"
+      es: "Asistente de docencia, Departamento de Economía"
     org:
       en: "University of Molise"
       it: "Università del Molise"
@@ -103,9 +103,9 @@ targeted:
       it: "Feb 2025"
       es: "Feb 2025"
     role:
-      en: "Lecturer — Digital Economy and Digital Methods"
-      it: "Docente — Economia Digitale e Metodi Digitali"
-      es: "Docente — Economía Digital y Métodos Digitales"
+      en: "Lecturer, Digital Economy and Digital Methods"
+      it: "Docente, Economia Digitale e Metodi Digitali"
+      es: "Docente, Economía Digital y Métodos Digitales"
     org:
       en: "Sviluppo Italia Molise · Targeted Training Programme"
       it: "Sviluppo Italia Molise · Programma di formazione mirata"

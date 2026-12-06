@@ -3,17 +3,17 @@ experience:
 - id: exp-sage-rise
   current: true
   period:
-    en: Sep 2026 — Present
-    it: Set 2026 — In corso
-    es: Sep 2026 — Actualidad
+    en: Sep 2026 – Present
+    it: Set 2026 – In corso
+    es: Sep 2026 – Actualidad
   role:
     en: Project Manager, WP5
     it: Project manager, WP5
     es: Project manager, WP5
   org:
-    en: University of Molise — SAGE-Rise project, WP5 Data-driven Technologies for Evidence-based Policies
-    it: Università del Molise — progetto SAGE-Rise, WP5 Data-driven Technologies for Evidence-based Policies
-    es: Universidad de Molise — proyecto SAGE-Rise, WP5 Data-driven Technologies for Evidence-based Policies
+    en: University of Molise, SAGE-Rise project, WP5 Data-driven Technologies for Evidence-based Policies
+    it: Università del Molise, progetto SAGE-Rise, WP5 Data-driven Technologies for Evidence-based Policies
+    es: Universidad de Molise, proyecto SAGE-Rise, WP5 Data-driven Technologies for Evidence-based Policies
   description:
     en: 'Territorial intelligence dashboard on access to essential services in ageing communities: indicators of
       spatial and social vulnerability, web-scraping and NLP pipelines on institutional and social-media data, predictive
@@ -33,9 +33,9 @@ experience:
 - id: exp-lazio
   current: false
   period:
-    en: May 2025 — Jul 2026
-    it: Mag 2025 — Lug 2026
-    es: May 2025 — Jul 2026
+    en: May 2025 – Jul 2026
+    it: Mag 2025 – Lug 2026
+    es: May 2025 – Jul 2026
   role:
     en: Research Scholarship Holder (borsa di ricerca)
     it: Borsista di ricerca
@@ -61,9 +61,9 @@ experience:
 - id: exp-instant
   current: true
   period:
-    en: Sep 2024 — Present
-    it: Set 2024 — In corso
-    es: Sep 2024 — Actualidad
+    en: Sep 2024 – Present
+    it: Set 2024 – In corso
+    es: Sep 2024 – Actualidad
   role:
     en: Founder and CFO (since Jul 2026); Data Analysis Strategist since Sep 2024
     it: Fondatore e CFO (da lug 2026); Data Analysis Strategist da set 2024
@@ -94,17 +94,17 @@ experience:
 - id: exp-phd
   current: false
   period:
-    en: Nov 2022 — Apr 2026
-    it: Nov 2022 — Apr 2026
-    es: Nov 2022 — Abr 2026
+    en: Nov 2022 – Apr 2026
+    it: Nov 2022 – Apr 2026
+    es: Nov 2022 – Abr 2026
   role:
     en: PhD Researcher in Economics
     it: Dottorando in Economia
     es: Investigador doctoral en Economía
   org:
-    en: University of Molise — Department of Economics — XXXVIII Cycle
-    it: Università del Molise — Dipartimento di Economia — XXXVIII ciclo
-    es: Universidad de Molise — Departamento de Economía — XXXVIII ciclo
+    en: University of Molise, Department of Economics, XXXVIII Cycle
+    it: Università del Molise, Dipartimento di Economia, XXXVIII ciclo
+    es: Universidad de Molise, Departamento de Economía, XXXVIII ciclo
   org_url:
     en: https://www.unimol.it/english/
     it: https://www.unimol.it/
@@ -132,9 +132,9 @@ experience:
 - id: exp-prin
   current: false
   period:
-    en: May 2024 — May 2025
-    it: Mag 2024 — Mag 2025
-    es: May 2024 — May 2025
+    en: May 2024 – May 2025
+    it: Mag 2024 – Mag 2025
+    es: May 2024 – May 2025
   role:
     en: Research Fellow (assegno di ricerca), PRIN 2022 project
     it: Assegnista di ricerca, progetto PRIN 2022
@@ -146,7 +146,7 @@ experience:
   org_url: null
   description:
     en: Empirical research on public-sector performance, healthcare efficiency and equity in the post-pandemic Italian
-      health system, contributing to outputs on fiscal constraints and health inequality.
+      health system; co-authored work on fiscal constraints and health inequality.
     it: Ricerca empirica sulla performance del settore pubblico, l'efficienza e l'equità del sistema sanitario italiano
       nel contesto post-pandemico, con contributi su vincoli di bilancio e disuguaglianze di salute.
     es: Investigación empírica sobre desempeño del sector público, eficiencia y equidad del sistema sanitario italiano
@@ -159,9 +159,9 @@ experience:
 - id: exp-ciat
   current: false
   period:
-    en: Aug 2023 — May 2024
-    it: Ago 2023 — Mag 2024
-    es: Ago 2023 — May 2024
+    en: Aug 2023 – May 2024
+    it: Ago 2023 – Mag 2024
+    es: Ago 2023 – May 2024
   role:
     en: Research Scholarship Holder (borsa di ricerca), CIAT food insecurity project
     it: Borsista di ricerca, progetto CIAT sull'insicurezza alimentare
@@ -189,9 +189,9 @@ experience:
 - id: exp-eutalia
   current: false
   period:
-    en: Apr 2023 — Dec 2023
-    it: Apr 2023 — Dic 2023
-    es: Abr 2023 — Dic 2023
+    en: Apr 2023 – Dec 2023
+    it: Apr 2023 – Dic 2023
+    es: Abr 2023 – Dic 2023
   role:
     en: Junior Expert in Policy Evaluation
     it: Junior Expert in valutazione delle politiche
@@ -214,20 +214,20 @@ experience:
   cross_ref: null
 visiting:
 - period:
-    en: Jan — Jul 2024
-    it: Gen — Lug 2024
-    es: Ene — Jul 2024
+    en: Jan – Jul 2024
+    it: Gen – Lug 2024
+    es: Ene – Jul 2024
   institution: Universitat Politècnica de València
   notes:
     en: Visiting PhD student (Doctor Europaeus mobility)
     it: Dottorando in visita (mobilità Doctor Europaeus)
     es: Doctorando visitante (movilidad Doctor Europaeus)
 education:
-- period: 2022 — 2026
+- period: 2022 – 2026
   title:
-    en: PhD in Economics — XXXVIII Cycle
-    it: Dottorato di Ricerca in Economia — XXXVIII ciclo
-    es: Doctorado en Economía — XXXVIII ciclo
+    en: PhD in Economics, XXXVIII cycle
+    it: Dottorato di Ricerca in Economia, XXXVIII ciclo
+    es: Doctorado en Economía, XXXVIII ciclo
   institution:
     en: University of Molise · Completed with Doctor Europaeus mention
     it: Università del Molise · Conseguito con menzione Doctor Europaeus
@@ -244,15 +244,15 @@ education:
       Prof. Giuliano Resce. Investigador doctoral visitante en la Universitat Politècnica de València (ene–jul 2024,
       anfitrión: Prof. Josep Domenech). Economía pública · Evaluación de políticas · Economía del desarrollo · Data
       analytics.'
-- period: 2017 — 2019
+- period: 2017 – 2019
   title:
     en: MSc in Management, Entrepreneurship & Innovation
     it: Laurea Magistrale in Management, Entrepreneurship & Innovation
     es: Máster en Management, Entrepreneurship & Innovation
   institution:
-    en: University of Molise — LM-77, summa cum laude
-    it: Università del Molise — LM-77, con lode
-    es: Universidad de Molise — LM-77, con honores
+    en: University of Molise, LM-77, summa cum laude
+    it: Università del Molise, LM-77, con lode
+    es: Universidad de Molise, LM-77, con honores
   notes:
     en: 'Thesis: La relazione tra vincoli finanziari e innovazione: un''analisi su un campione di imprese (The relationship
       between financial constraints and innovation: an analysis of a sample of firms). Supervisor: Prof. Filomena
@@ -262,7 +262,7 @@ education:
     es: 'Tesis: La relazione tra vincoli finanziari e innovazione: un''analisi su un campione di imprese (La relación
       entre restricciones financieras e innovación: un análisis sobre una muestra de empresas). Directora: Prof.ª
       Filomena Pietrovito. Microeconomía, macroeconomía, economía institucional, econometría.'
-- period: 2019 — 2020
+- period: 2019 – 2020
   title:
     en: Master in Global Marketing Communication & Made in Italy
     it: Master in Global Marketing Communication & Made in Italy
@@ -281,27 +281,27 @@ awards:
     it: Premio
     es: Premio
   text:
-    en: America Giovani Prize, Fondazione Italia USA — top 1,000 Italian graduates for academic excellence (2019).
-    it: Premio America Giovani, Fondazione Italia USA — primi 1.000 laureati d'Italia per l'eccellenza accademica
+    en: America Giovani Prize, Fondazione Italia USA, top 1,000 Italian graduates for academic excellence (2019).
+    it: Premio America Giovani, Fondazione Italia USA, primi 1.000 laureati d'Italia per l'eccellenza accademica
       (2019).
-    es: Premio America Giovani, Fondazione Italia USA — primeros 1.000 graduados de Italia por excelencia académica
+    es: Premio America Giovani, Fondazione Italia USA, primeros 1.000 graduados de Italia por excelencia académica
       (2019).
 - tag:
     en: Credential
     it: Abilitazione
     es: Habilitación
   text:
-    en: Chartered Accountant — Albo Dottori Commercialisti (2022).
-    it: Dottore Commercialista — Albo dei Dottori Commercialisti (2022).
-    es: Auditor (Dottore Commercialista) — Albo dei Dottori Commercialisti (2022).
+    en: Chartered Accountant, Albo Dottori Commercialisti (2022).
+    it: Dottore Commercialista, Albo dei Dottori Commercialisti (2022).
+    es: Auditor (Dottore Commercialista), Albo dei Dottori Commercialisti (2022).
 - tag:
     en: Credential
     it: Abilitazione
     es: Habilitación
   text:
-    en: Statutory Auditor — Italian Ministry of Economy and Finance (2023).
-    it: Revisore Legale — Ministero dell'Economia e delle Finanze (2023).
-    es: Revisor Legal de Cuentas — Ministerio de Economía y Finanzas de Italia (2023).
+    en: Statutory Auditor, Italian Ministry of Economy and Finance (2023).
+    it: Revisore Legale, Ministero dell'Economia e delle Finanze (2023).
+    es: Revisor Legal de Cuentas, Ministerio de Economía y Finanzas de Italia (2023).
 - tag:
     en: Referee
     it: Revisore
@@ -313,11 +313,11 @@ awards:
     it: Organizzazione
     es: Organización
   text:
-    en: CARMA 2025 (Rome) · CARMA 2024 (Valencia) · HEAd'24 — 10th International Conference on Higher Education
+    en: CARMA 2025 (Rome) · CARMA 2024 (Valencia) · HEAd'24, 10th International Conference on Higher Education
       Advances.
-    it: CARMA 2025 (Roma) · CARMA 2024 (València) · HEAd'24 — 10th International Conference on Higher Education
+    it: CARMA 2025 (Roma) · CARMA 2024 (València) · HEAd'24, 10th International Conference on Higher Education
       Advances.
-    es: CARMA 2025 (Roma) · CARMA 2024 (Valencia) · HEAd'24 — 10th International Conference on Higher Education
+    es: CARMA 2025 (Roma) · CARMA 2024 (Valencia) · HEAd'24, 10th International Conference on Higher Education
       Advances.
 - tag:
     en: Languages
@@ -346,20 +346,20 @@ training:
     it: Web Scraping in Python e in R
     es: Web Scraping en Python y en R
   venue:
-    en: 'DataCamp (2026) — rvest and httr: HTML parsing, CSS and XPath selectors, HTTP requests'
-    it: 'DataCamp (2026) — rvest e httr: parsing HTML, selettori CSS e XPath, richieste HTTP'
-    es: 'DataCamp (2026) — rvest y httr: parsing HTML, selectores CSS y XPath, peticiones HTTP'
+    en: 'DataCamp (2026), rvest and httr: HTML parsing, CSS and XPath selectors, HTTP requests'
+    it: 'DataCamp (2026), rvest e httr: parsing HTML, selettori CSS e XPath, richieste HTTP'
+    es: 'DataCamp (2026), rvest y httr: parsing HTML, selectores CSS y XPath, peticiones HTTP'
 - title:
     en: Working with Geospatial Data in Python
     it: Working with Geospatial Data in Python
     es: Working with Geospatial Data in Python
   venue:
-    en: DataCamp (2026) — GeoPandas, spatial joins, CRS and projections, overlays, introduction to raster data
-    it: DataCamp (2026) — GeoPandas, spatial join, sistemi di riferimento e proiezioni, overlay, introduzione ai
+    en: DataCamp (2026), GeoPandas, spatial joins, CRS and projections, overlays, introduction to raster data
+    it: DataCamp (2026), GeoPandas, spatial join, sistemi di riferimento e proiezioni, overlay, introduzione ai
       dati raster
-    es: DataCamp (2026) — GeoPandas, uniones espaciales, CRS y proyecciones, overlays, introducción a los datos
+    es: DataCamp (2026), GeoPandas, uniones espaciales, CRS y proyecciones, overlays, introducción a los datos
       ráster
-- title: NASA ARSET — Fundamentals of Remote Sensing · Hyperspectral Data for Land and Coastal Systems
+- title: 'NASA ARSET: Fundamentals of Remote Sensing · Hyperspectral Data for Land and Coastal Systems'
   venue:
     en: NASA Applied Remote Sensing Training Program (2026)
     it: NASA Applied Remote Sensing Training Program (2026)
@@ -370,37 +370,37 @@ training:
   - label: Hyperspectral Data
     url: https://www.earthdata.nasa.gov/learn/trainings/hyperspectral-data-land-coastal-systems
 - title:
-    en: EO Summer School — Satellite Data in Agricultural and Environmental Economics
-    it: EO Summer School — Satellite Data in Agricultural and Environmental Economics
-    es: EO Summer School — Satellite Data in Agricultural and Environmental Economics
+    en: 'EO Summer School: Satellite Data in Agricultural and Environmental Economics'
+    it: 'EO Summer School: Satellite Data in Agricultural and Environmental Economics'
+    es: 'EO Summer School: Satellite Data in Agricultural and Environmental Economics'
   venue:
-    en: University of Milan, Dept. of Environmental Science and Policy (2026) — remote sensing and Google Earth
+    en: University of Milan, Dept. of Environmental Science and Policy (2026), remote sensing and Google Earth
       Engine, with the Land Economics Group, University of Bonn
-    it: Università degli Studi di Milano, Dip. di Scienze e Politiche Ambientali (2026) — telerilevamento e Google
+    it: Università degli Studi di Milano, Dip. di Scienze e Politiche Ambientali (2026), telerilevamento e Google
       Earth Engine, con il Land Economics Group dell'Università di Bonn
-    es: Universidad de Milán, Dep. de Ciencias y Políticas Ambientales (2026) — teledetección y Google Earth Engine,
+    es: Universidad de Milán, Dep. de Ciencias y Políticas Ambientales (2026), teledetección y Google Earth Engine,
       con el Land Economics Group de la Universidad de Bonn
 - title: SoBigData Academy Camp
-  venue: SoBigData Research Infrastructure (2026) — Data Science, Machine Learning, Data Ethics and Social Data
+  venue: SoBigData Research Infrastructure (2026), Data Science, Machine Learning, Data Ethics and Social Data
     Analysis
 - title:
     en: Advanced Econometrics & Applied Econometrics and Big Data
     it: Advanced Econometrics e Applied Econometrics and Big Data
     es: Advanced Econometrics y Applied Econometrics and Big Data
-  venue: LSE Summer School (2025) — Dr. M. Schafgans, Dr. M. Gmeiner; Prof. T. Komarova
+  venue: LSE Summer School (2025), Dr. M. Schafgans, Dr. M. Gmeiner; Prof. T. Komarova
 - title: 'Modern Causal Inference: Bridging Theory and Practice'
-  venue: 6th Summer School in Advanced Economics — University of Ioannina, Spetses (2025) — Prof. J. M. Wooldridge,
+  venue: 6th Summer School in Advanced Economics, University of Ioannina, Spetses (2025), Prof. J. M. Wooldridge,
     Prof. P. Sant'Anna
 - title:
     en: Introductory Econometrics & Panel Data Econometrics
     it: Econometria introduttiva ed Econometria dei dati panel
     es: Econometría introductoria y Econometría de datos de panel
-  venue: SIdE — Prof. G. Calzolari (2024); Prof. M. E. Bontempi, Prof. R. Golinelli, Dr. I. Mammi (2024)
+  venue: SIdE, Prof. G. Calzolari (2024); Prof. M. E. Bontempi, Prof. R. Golinelli, Dr. I. Mammi (2024)
 - title:
     en: Evaluation of Development Policies
     it: Valutazione delle politiche di sviluppo
     es: Evaluación de Políticas de Desarrollo
-  venue: International School for Advanced Training — Prof. P. Montalbano, Prof. F. C. Rosati, Prof. C. Pietrobelli
+  venue: International School for Advanced Training, Prof. P. Montalbano, Prof. F. C. Rosati, Prof. C. Pietrobelli
     (2023)
 - title: Professional Certificate in Data Science
   venue: Harvard Online (2023)
