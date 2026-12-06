@@ -50,8 +50,8 @@
     it: Italia a strati — una colonna per ogni km²
     es: Italia por capas — una columna por cada km²
   summary:
-    en: Italy drawn as 303,000 3D columns, one per km² of the 2021 census grid, in seven layers: shape, people,
-      mapped places, buildings, night light, air and the land where nobody lives. A slider shows how concentrated
+    en: Italy drawn as 303,000 3D columns, one per km² of the 2021 census grid, in seven layers (shape, people,
+      mapped places, buildings, night light, air and the land where nobody lives). A slider shows how concentrated
       each layer is (half of the residents live on 1.9% of the land), and you can search any of the 7,904
       municipalities for its official figures.
     it: L'Italia come 303.000 colonne in 3D, una per km² della griglia del censimento 2021, in sette strati (forma,
